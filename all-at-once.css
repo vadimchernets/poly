@@ -1,0 +1,8 @@
+/* Purchase contents within a price card or the app's download block. */
+.all-at-once { margin-block: 16px; text-align: start; overflow-wrap: anywhere; }
+.all-at-once > summary, .pab .all-at-once > summary { color: #fff; cursor: pointer; min-height: 44px; padding-block: 8px; box-sizing: border-box; font-weight: 700; line-height: 1.5; }
+.all-at-once > summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.all-at-once > p { line-height: 1.6; }
+.all-at-once > ul, .shop .all-at-once > ul { display: block; list-style: disc; padding-inline-start: 1.4em; margin-block: 12px; }
+.all-at-once > ul > li, .shop .all-at-once > ul > li { display: list-item; margin-block: 12px; padding: 0; border: 0; border-radius: 0; background: none; line-height: 1.6; }
+.all-at-once > ul > li::before { content: none; }

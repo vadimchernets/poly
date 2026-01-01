@@ -1,0 +1,24 @@
+/* The «About us» card above the footer of every page (owner 24.12.2026): words only, no picture — a large title on one side, the two pairs of
+   phrases on the other. The accent follows the page: amber on /phone-coding/, violet elsewhere. */
+.abn{--abn-accent:var(--team67-accent,#a99bff);--abn-ink:#f4f2ff;--abn-h:#fff;--abn-p:#e4e1f1;--abn-line:rgba(255,255,255,.12);--abn-edge:rgba(255,255,255,.1);--abn-btn:rgba(169,155,255,.12);--abn-btn2:rgba(169,155,255,.28);--abn-bg:radial-gradient(70% 120% at 0 0,rgba(102,126,234,.2),transparent 62%),radial-gradient(60% 110% at 100% 100%,rgba(118,75,162,.22),transparent 65%),#0d0c18;position:relative;isolation:isolate;box-sizing:border-box;display:grid;grid-template-columns:minmax(190px,.42fr) 1fr;gap:28px 48px;width:calc(100% - 40px);max-width:1160px;margin:56px auto 64px;padding:56px;overflow:hidden;
+ border-radius:26px;border:1px solid var(--abn-edge);background:var(--abn-bg);color:var(--abn-ink);box-shadow:0 30px 80px -44px rgba(102,126,234,.55);font-family:inherit;text-align:start}
+.abn *{box-sizing:border-box}
+.abn::before{content:"";position:absolute;top:0;left:56px;right:56px;height:2px;background:linear-gradient(90deg,transparent,var(--abn-accent) 22%,var(--abn-accent) 50%,transparent)}
+.abn h2{margin:0;padding:0;border:0;background:none;-webkit-text-fill-color:currentColor;font-size:clamp(2rem,3.9vw,3.1rem);line-height:1.08;font-weight:800;letter-spacing:-.02em;color:var(--abn-h);text-align:start;text-transform:none}
+.abn-c{min-width:0;max-width:760px}
+.abn p{margin:0;padding:0 0 26px;border:0;max-width:none;font-size:1.13rem;line-height:1.55;font-weight:400;color:var(--abn-p);text-align:start}
+.abn p+p{padding-top:26px;border-top:1px solid var(--abn-line)}
+.abn p span{display:block}
+.abn p span+span{margin-top:12px}
+.abn a.abn-a{display:inline-flex;align-items:center;gap:8px;min-height:48px;margin-top:4px;padding:11px 22px;border-radius:999px;border:1px solid var(--abn-accent);background:var(--abn-btn);color:var(--abn-h);font-size:1rem;line-height:1.3;font-weight:700;text-decoration:none;transition:background .2s,transform .2s}
+.abn a.abn-a:hover,.abn a.abn-a:focus-visible{background:var(--abn-btn2);transform:translateY(-1px)}
+.abn[dir=rtl] .abn-a span{transform:scaleX(-1)}
+@media (max-width:760px){.abn{display:block;width:calc(100% - 24px);margin:32px auto 40px;padding:32px 20px 24px;border-radius:20px}
+ .abn::before{left:20px;right:20px}.abn h2{margin-bottom:20px}.abn p{padding-bottom:20px;font-size:1.05rem}.abn p+p{padding-top:20px}
+ .abn a.abn-a{display:flex;justify-content:center;text-align:center}}
+@media (prefers-reduced-motion:reduce){.abn a.abn-a{transition:none}}
+@media print{.abn{display:none}}
+/* Light pages, the same rule as the app block (app-block.css): on a light device /research/, /<lang>/new/, the pages on /style.css alone and /money/
+   take the light colours; on /money/ the person's own theme button wins. Dark pages (site.css) keep the dark card. */
+@media (prefers-color-scheme:light){:is(body.research,html:not([data-theme="dark"]):has(link[href^="/style.css"]):not(:has(link[href^="/site.css"])) body,html:not([data-theme="dark"]):has(link[href*="market-page.css"]) body) .abn{--abn-accent:#6e3fa3;--abn-ink:#1d1a26;--abn-h:#1d1a26;--abn-p:#3d3852;--abn-line:#e6e1f2;--abn-edge:#e6e1f2;--abn-btn:rgba(110,63,163,.07);--abn-btn2:rgba(110,63,163,.16);--abn-bg:radial-gradient(90% 70% at 50% 0%,rgba(102,126,234,.08),transparent 70%),linear-gradient(180deg,#fff,#f6f3fd);box-shadow:0 24px 60px -34px rgba(118,75,162,.4)}}
+html[data-theme="light"]:has(link[href*="market-page.css"]) .abn{--abn-accent:#6e3fa3;--abn-ink:#1d1a26;--abn-h:#1d1a26;--abn-p:#3d3852;--abn-line:#e6e1f2;--abn-edge:#e6e1f2;--abn-btn:rgba(110,63,163,.07);--abn-btn2:rgba(110,63,163,.16);--abn-bg:radial-gradient(90% 70% at 50% 0%,rgba(102,126,234,.08),transparent 70%),linear-gradient(180deg,#fff,#f6f3fd);box-shadow:0 24px 60px -34px rgba(118,75,162,.4)}

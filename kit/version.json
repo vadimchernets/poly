@@ -1,0 +1,301 @@
+{
+ "app": {
+  "a1": {
+   "android": "1.5.8",
+   "ios": "1.5.1"
+  },
+  "a2": {
+   "android": "1.5.8",
+   "ios": "1.5.1"
+  }
+ },
+ "kit": "1.5.37",
+ "news": {
+  "am": "የሚመርጡት ሁለት ኮርሶች አሉ፦ መሠረታዊው ኮርስ 2 ወር ይፈጃል፤ ሙሉው ኮርስ ደግሞ 12 ወር ይፈጃል፣ 6 የምስክር ወረቀቶችም ይሰጣል። Poly ከቪዲዮዎ ላይ ጫጫታ ማስወገድና ርዕስ መጨመርም ይችላል። \"Poly ክፈት\" ይበሉ።",
+  "ar": "هناك دورتان للاختيار: الدورة الأساسية مدتها شهران (2)، والدورة الكاملة مدتها 12 شهرًا وتمنحك 6 شهادات. ويمكن لبرنامج Poly أيضًا إزالة الضوضاء من الفيديو الخاص بك وإضافة عنوان مكتوب عليه. قل: «افتح Poly».",
+  "bg": "Можете да избирате от два курса: основният курс трае 2 месеца, а пълният трае 12 месеца и дава 6 сертификата. Poly може също да премахне шума от Вашето видео и да добави надпис върху него. Кажете „отвори Poly“.",
+  "bn": "দুটি পাঠক্রম থেকে বেছে নিন: প্রাথমিক পাঠক্রমটি 2 মাসের, আর পূর্ণ পাঠক্রমটি 12 মাসের এবং এতে 6টি সনদ পাওয়া যায়। Poly আপনার ভিডিও থেকে বাড়তি আওয়াজ সরাতে পারে এবং তার উপর শিরোনাম লিখে দিতে পারে। বলুন: \"Poly খোলো\"।",
+  "cs": "Na výběr jsou dva kurzy: základní kurz trvá 2 měsíce a úplný kurz trvá 12 měsíců a získáte v něm 6 certifikátů. Poly také umí odstranit šum z vašeho videa a přidat do něj titulek. Řekněte „otevři Poly“.",
+  "de": "Zwei Kurse stehen zur Wahl: Der Grundkurs dauert 2 Monate, der vollständige Kurs dauert 12 Monate und bringt 6 Zertifikate. Poly kann auch Störgeräusche aus Ihrem Video entfernen und eine Überschrift einfügen. Sagen Sie „Poly öffnen“.",
+  "el": "Υπάρχουν δύο σειρές μαθημάτων για να διαλέξετε: η βασική διαρκεί 2 μήνες, ενώ η πλήρης διαρκεί 12 μήνες και δίνει 6 πιστοποιητικά. Το Poly μπορεί επίσης να αφαιρέσει τον θόρυβο από το βίντεό σας και να προσθέσει έναν τίτλο. Πείτε «άνοιξε το Poly».",
+  "en": "There are two courses to choose from: the basic course takes 2 months, and the full course takes 12 months and gives you 6 certificates. Poly can also remove noise from your video and put a title on it. Say \"open Poly\".",
+  "es": "Hay dos cursos para elegir: el curso básico dura 2 meses, y el curso completo dura 12 meses y da 6 certificados. Poly también puede quitar el ruido de su video y ponerle un título. Diga «abre Poly».",
+  "fil": "May dalawang kursong mapagpipilian: ang pangunahing kurso ay 2 buwan, at ang buong kurso ay 12 buwan at may 6 na sertipiko. Kaya rin ng Poly na alisin ang ingay sa iyong video at lagyan ito ng pamagat. Sabihin: \"buksan ang Poly\".",
+  "fr": "Deux cours au choix : le cours de base dure 2 mois, et le cours complet dure 12 mois et donne 6 certificats. Poly peut aussi enlever le bruit de votre vidéo et y ajouter un titre. Dites « ouvre Poly ».",
+  "ha": "Akwai kwas biyu da za ka zaɓa: kwas na asali yana ɗaukar watanni 2, cikakken kwas kuma watanni 12 kuma yana ba da takardun shaida 6. Poly kuma zai iya cire hayaniya daga bidiyonka ya sa masa take. Ka ce \"buɗe Poly\".",
+  "hi": "दो पाठ्यक्रमों में से चुनें: बुनियादी पाठ्यक्रम 2 महीने का है, और पूरा पाठ्यक्रम 12 महीने का है, जिसमें 6 प्रमाणपत्र मिलते हैं। Poly आपके वीडियो से शोर भी हटा सकता है और उस पर शीर्षक लिख सकता है। कहें: \"Poly खोलो\"।",
+  "id": "Ada dua kursus untuk dipilih: kursus dasar lamanya 2 bulan, dan kursus lengkap lamanya 12 bulan serta memberi 6 sertifikat. Poly juga bisa menghilangkan suara bising dari video Anda dan menambahkan judul di video. Katakan \"buka Poly\".",
+  "it": "Ci sono due corsi tra cui scegliere: il corso base dura 2 mesi, e il corso completo dura 12 mesi e dà 6 certificati. Poly può anche togliere il rumore dal suo video e aggiungere un titolo. Dica «apri Poly».",
+  "ja": "コースは2つから選べます。基本コースは2か月、完全コースは12か月で、修了証が6つもらえます。Polyは動画の雑音を消したり、画面に題名の文字を入れたりすることもできます。「Polyを開いて」と言ってください。",
+  "ko": "두 가지 과정 중에서 고를 수 있어요. 기본 과정은 2개월이고, 전체 과정은 12개월이며 수료증 6개를 받아요. Poly는 동영상의 잡음을 없애고 화면에 제목도 넣어 드려요. \"Poly 열어\"라고 말하세요.",
+  "mr": "निवडण्यासाठी दोन अभ्यासक्रम आहेत: मूलभूत अभ्यासक्रम 2 महिन्यांचा आहे, तर पूर्ण अभ्यासक्रम 12 महिन्यांचा आहे आणि त्यात 6 प्रमाणपत्रे मिळतात. Poly तुमच्या व्हिडिओमधला गोंगाट काढू शकतो आणि त्यावर शीर्षकही लिहू शकतो. ‘Poly उघड’ असं म्हणा.",
+  "ms": "Ada dua kursus untuk dipilih: kursus asas mengambil masa 2 bulan, dan kursus penuh mengambil masa 12 bulan serta memberi 6 sijil. Poly juga boleh membuang bunyi bising daripada video anda dan menambah tajuk pada video. Katakan \"buka Poly\".",
+  "nl": "U kunt kiezen uit twee cursussen: de basiscursus duurt 2 maanden, de volledige cursus duurt 12 maanden en levert 6 certificaten op. Poly kan ook ruis uit uw video halen en er een titel op zetten. Zeg \"open Poly\".",
+  "pl": "Do wyboru są dwa kursy: podstawowy trwa 2 miesiące, a pełny trwa 12 miesięcy i daje 6 certyfikatów. Poly może też usunąć szum z Pana/Pani filmu i dodać na nim napis z tytułem. Wystarczy powiedzieć „otwórz Poly”.",
+  "pt": "Há dois cursos à escolha: o curso básico dura 2 meses, e o curso completo dura 12 meses e dá 6 certificados. O Poly também pode tirar o ruído do seu vídeo e colocar nele um título. Diga «abrir Poly».",
+  "ro": "Aveți de ales între două cursuri: cursul de bază durează 2 luni, iar cursul complet durează 12 luni și oferă 6 certificate. Poly poate și să elimine zgomotul din videoclipul dumneavoastră și să îi adauge un titlu. Spuneți „deschide Poly”.",
+  "ru": "На выбор два курса: базовый идёт 2 месяца, а полный — 12 месяцев и даёт 6 сертификатов. Ещё Poly может убрать шум из вашего видео и добавить на него подпись. Скажите «открой Poly».",
+  "sk": "Na výber sú dva kurzy: základný kurz trvá 2 mesiace a úplný kurz trvá 12 mesiacov a získate v ňom 6 certifikátov. Poly vie tiež odstrániť šum z vášho videa a pridať doň titulok. Povedzte „otvor Poly“.",
+  "sw": "Kuna kozi mbili za kuchagua: kozi ya msingi inachukua miezi 2, na kozi kamili inachukua miezi 12 na inatoa vyeti 6. Poly pia inaweza kuondoa kelele kwenye video yako na kuweka kichwa cha maneno juu yake. Sema \"fungua Poly\".",
+  "ta": "தேர்வு செய்ய இரண்டு பயிற்சி வகுப்புகள் உள்ளன: அடிப்படை வகுப்பு 2 மாதங்கள், முழு வகுப்பு 12 மாதங்கள், அதில் 6 சான்றிதழ்கள் கிடைக்கும். Poly உங்கள் வீடியோவில் உள்ள இரைச்சலை நீக்கி, அதன் மேல் தலைப்பையும் சேர்க்கும். ‘Poly திற’ என்று சொல்லுங்கள்.",
+  "te": "ఎంచుకోవడానికి రెండు పాఠ్యక్రమాలు ఉన్నాయి: ప్రాథమిక పాఠ్యక్రమం 2 నెలలు, పూర్తి పాఠ్యక్రమం 12 నెలలు, అందులో 6 ధృవపత్రాలు వస్తాయి. Poly మీ వీడియోలోని శబ్దాలను తొలగించి, దానిపై శీర్షిక కూడా పెట్టగలదు. ‘Poly తెరువు’ అని చెప్పండి.",
+  "th": "มีหลักสูตรให้เลือก 2 แบบ: หลักสูตรพื้นฐานใช้เวลา 2 เดือน ส่วนหลักสูตรเต็มใช้เวลา 12 เดือนและได้ใบรับรอง 6 ใบ Poly ยังช่วยลบเสียงรบกวนออกจากวิดีโอของคุณ และใส่ชื่อเรื่องบนวิดีโอได้ด้วย พูดว่า \"เปิด Poly\"",
+  "tr": "Seçebileceğiniz iki kurs var: temel kurs 2 ay sürer, tam kurs ise 12 ay sürer ve 6 sertifika verir. Poly ayrıca videonuzdaki gürültüyü temizleyebilir ve videoya başlık ekleyebilir. \"Poly aç\" deyin.",
+  "uk": "На вибір два курси: базовий триває 2 місяці, а повний — 12 місяців і дає 6 сертифікатів. Ще Poly може прибрати шум із вашого відео та додати на нього підпис. Скажіть «відкрий Poly».",
+  "ur": "دو کورسز میں سے چنیں: بنیادی کورس 2 مہینے کا ہے، اور مکمل کورس 12 مہینے کا ہے جس میں 6 سرٹیفکیٹ ملتے ہیں۔ Poly آپ کی ویڈیو سے شور بھی ہٹا سکتا ہے اور اس پر عنوان لکھ سکتا ہے۔ کہیں: \"Poly کھولو\"۔",
+  "uz": "Tanlash uchun ikkita kurs bor: asosiy kurs 2 oy davom etadi, toʻliq kurs esa 12 oy davom etadi va 6 ta sertifikat beradi. Poly videongizdagi shovqinni olib tashlashi va unga sarlavha qoʻshishi ham mumkin. \"Poly och\" deng.",
+  "vi": "Có hai khóa học để bạn chọn: khóa cơ bản học trong 2 tháng, còn khóa đầy đủ học trong 12 tháng và được cấp 6 chứng chỉ. Poly còn có thể lọc tiếng ồn trong video của bạn và thêm dòng tiêu đề lên video. Hãy nói \"mở Poly\".",
+  "zh": "有两种课程可选：基础课程学 2 个月；完整课程学 12 个月，可获得 6 张证书。Poly 还能去掉您视频里的杂音，并在画面上加标题。请说“打开 Poly”。"
+ },
+ "plus": {
+  "am": {
+   "sha256": "230b10e9c2c9375188e9dd10f89c95aab34122bb9814205eba6d270cf6bc73f0"
+  },
+  "ar": {
+   "sha256": "8583ab30aea9894e68d3f839e29e4b75e2f6a915b891dd3f7898f3784f10b560"
+  },
+  "bg": {
+   "sha256": "36ca809ec550359a78700ad129953512ab25f3b09d621781f9f1044c66660d92"
+  },
+  "bn": {
+   "sha256": "1e321fe2e2c5c5c20a01ec43927004495ea5aa6b65d1c5d459c58cefaadc7f28"
+  },
+  "cs": {
+   "sha256": "8e394dab0f74600b9e4e2350e237de2af93c24844b25392c130f1a91b42030f1"
+  },
+  "de": {
+   "sha256": "51910af8af749acf7a611f297e39f3270573ad622f1544bb44c095253c33a234"
+  },
+  "el": {
+   "sha256": "ae4c9d442700c68316e4cef8884ceadcfff46b06fcfb0e6371580a0aee34bfcf"
+  },
+  "en": {
+   "sha256": "99d07d619db77aee8b354ce863febb7dec8858de57f3db2f405e23565a391355"
+  },
+  "es": {
+   "sha256": "6e73737aa82e435303ead741928a77f895a77c31e05b0d708ab07f13b568859d"
+  },
+  "fil": {
+   "sha256": "ab2c6aa7a5b8e8afd9fa051c5b47bad387bf4dee6ba25087d80dae587631023a"
+  },
+  "fr": {
+   "sha256": "5248668651e3ff5fa70fca023a6e2c3917d96807e499611e13b97918e08a8b14"
+  },
+  "ha": {
+   "sha256": "be047ebeea1e0a3a0a91ee31b91e4ef3db5e01708287928b7eecd8c91f501ba7"
+  },
+  "hi": {
+   "sha256": "045adbb454645ad6c834d4d821d0a35f8eb6689ecbd3fdbed6af9f879ffadd88"
+  },
+  "id": {
+   "sha256": "2dc18910d7682a7596157868a7fa00776afe70557ec1afb2610fe3c49f39daf5"
+  },
+  "it": {
+   "sha256": "146bba21b7ab5f5f9d7ca010efd04680d209f2b4cc69e550597d5e8468e6b3f8"
+  },
+  "ja": {
+   "sha256": "008ed82aa9c6fee3d866bd08d85234ea68f0564fb22fa97fc4ce39f183a7ec30"
+  },
+  "ko": {
+   "sha256": "b6f90e8e79ee26cd3b8eb7a81b9505757248083e2db6036577b20f00ed69171c"
+  },
+  "mr": {
+   "sha256": "3a1fa584bc34672bc366204e8bb59a07ea1a6a2c67719701817e796014c1378b"
+  },
+  "ms": {
+   "sha256": "df286eb00c78d7cd18f36286456c384c9f44f3c36521dd1722b1505b3eb3686d"
+  },
+  "nl": {
+   "sha256": "a3726b4e3a953a078a11046517303aef049731961241e41348800979a6f0abd0"
+  },
+  "pl": {
+   "sha256": "5d42c94f280a236103c61a6ccb087aaf17ba1e144bd6199aeade4396fe9889ff"
+  },
+  "pt": {
+   "sha256": "a1cf76d3cd6b5047ef87e271d1ca2ac8cfb514aa3856f3c3a8b3f20340a5df68"
+  },
+  "ro": {
+   "sha256": "447b5072a15e5a3c58ef7455114330e2c9abc38745fa3b2251e350739698b192"
+  },
+  "ru": {
+   "sha256": "bf5c42cc8ca23ec6a999fffb72d19639b891f9d46b22cb3cda98059d9cfcdb63"
+  },
+  "sk": {
+   "sha256": "d6cc86552512dfa51871d3695fce9e10f0cd8ff85718ed6a6a371d051bb9c7d7"
+  },
+  "sw": {
+   "sha256": "d86ff282201e41c44822316c3cee0d031c55798e4f3fe89a7635dd73566c5bb3"
+  },
+  "ta": {
+   "sha256": "9ade412c1ab01fcf63fbb3d2b90ab6579982703dc43eed7222bf470e5ed09d39"
+  },
+  "te": {
+   "sha256": "689613ea8fb4207e6fa464834dd55062f14cf20175f8c5152bdeb7ec3c7ab256"
+  },
+  "th": {
+   "sha256": "a5d5dda283771060de3c154c2b54a6ebcf318035076f2d61d190cf52c17a24f9"
+  },
+  "tr": {
+   "sha256": "f30e4a585ea20c3e7e1330fa76e8bcbd4e5ba4b3d5a46b82da787203d43f8c59"
+  },
+  "uk": {
+   "sha256": "913b8d05d1204e24f4e9db540422ddafa81878f1d58f2be6c3d7b05287505a7d"
+  },
+  "ur": {
+   "sha256": "7d52985d1eb8c18933ea7256f00fcddfc9493b4207a2db65bba039194f753c38"
+  },
+  "uz": {
+   "sha256": "26057037b79b763d55ca874fd96e8b63b4d1382f208b3acea00b7d5130ac9306"
+  },
+  "vi": {
+   "sha256": "3f9a595d367355a7bdc8cd5b2e69b3fa90a170155dc643fa87c214f836d88573"
+  },
+  "zh": {
+   "sha256": "703272c3521435fb4e3ac226885b834cf9d0284da3314f6f56e9b412e598af47"
+  }
+ },
+ "sig": "181b2a437ccd923287c98c1d0739de79708f9fdc83adaef639921d09ca3cc4ab922c77dcf0609ba4c440957dc15f5c7277b59e1211192d4b6292eb3eb23adb02",
+ "v": 1,
+ "zips": {
+  "am": {
+   "sha256": "916fa3d91392d53aca035ab73b4353f4edbe46f4b3ac3e8f5e03ddbf52fdf153",
+   "url": "https://polyhelper.ai/am/update.zip"
+  },
+  "ar": {
+   "sha256": "258ef181e38b1b7639a9e463b81310db8f9c31cdc52da723978844c1c3c8838a",
+   "url": "https://polyhelper.ai/ar/update.zip"
+  },
+  "bg": {
+   "sha256": "0d1afa37650e35ce790b0072fd7f1ba8af9e40c091eac0b8a7cf05385616685b",
+   "url": "https://polyhelper.ai/bg/update.zip"
+  },
+  "bn": {
+   "sha256": "bd007857d0f19df230fd6bbd51cd955ab3f3464c385f105967ab664e7f9dce6e",
+   "url": "https://polyhelper.ai/bn/update.zip"
+  },
+  "cs": {
+   "sha256": "61ab772143106330e60ae3f1c242b6ee954237f39af0bd047570b7a84ace6f07",
+   "url": "https://polyhelper.ai/cs/update.zip"
+  },
+  "de": {
+   "sha256": "01c2c70bf226ea0ce6fb773c9eec7b3bcfeeee266719f383f95684c5112fd045",
+   "url": "https://polyhelper.ai/de/update.zip"
+  },
+  "el": {
+   "sha256": "66886885f4bd310fd0729cce47f0a06e63f809a47af0309e65eabfa22700e571",
+   "url": "https://polyhelper.ai/el/update.zip"
+  },
+  "en": {
+   "sha256": "5ea05fc97f257b6f5b2378a86ce526c62f698a69090cbdfcbdffd64f9f5bd305",
+   "url": "https://polyhelper.ai/en/update.zip"
+  },
+  "es": {
+   "sha256": "86fd0f7f915c068b514a81a4c7f737866b6d90c537110ca6889f444c23f19337",
+   "url": "https://polyhelper.ai/es/update.zip"
+  },
+  "fil": {
+   "sha256": "ebab8d2f15a86b643605b19f790df086f841fbafad1dae18ba9c78f655b29924",
+   "url": "https://polyhelper.ai/fil/update.zip"
+  },
+  "fr": {
+   "sha256": "9b48560bddedfa8cba66406be2c5cda8b58ac5043f1ac1242d9fb01196f072ad",
+   "url": "https://polyhelper.ai/fr/update.zip"
+  },
+  "ha": {
+   "sha256": "36997c8a72c28b40cedeffbab89fc5cdbd8ee8b9031efc44594864888f95c3b7",
+   "url": "https://polyhelper.ai/ha/update.zip"
+  },
+  "hi": {
+   "sha256": "777223ef46ba2d8fcd3125b1d7a72ca1d828d9ea48fd956675e4da78075f92b0",
+   "url": "https://polyhelper.ai/hi/update.zip"
+  },
+  "id": {
+   "sha256": "a0daf582273ee23b38d9634b64dc0b36d67e585dc064a286dbdc8d748149e777",
+   "url": "https://polyhelper.ai/id/update.zip"
+  },
+  "it": {
+   "sha256": "44366f2b9b50136c0bde2b4ddc0e5c2844bdc7f6dc144d679c2ddcd774d456b8",
+   "url": "https://polyhelper.ai/it/update.zip"
+  },
+  "ja": {
+   "sha256": "72a0f2882faf405d5e04a2c5e6e198e1cc1ea5a98356fc7e288fe100ae2ac626",
+   "url": "https://polyhelper.ai/ja/update.zip"
+  },
+  "ko": {
+   "sha256": "1dab5fc4728352b7e70922853bdec8b0785d4a42b2cc469555d40d0979c49ac2",
+   "url": "https://polyhelper.ai/ko/update.zip"
+  },
+  "mr": {
+   "sha256": "aef6f193ed98960ea9146ae91a771847ad5ca5136c167bacc82672fa4d98f25e",
+   "url": "https://polyhelper.ai/mr/update.zip"
+  },
+  "ms": {
+   "sha256": "70e01d07815a5da928c86ac790c79ea7d0d4175c6889498c945157c992eadbd5",
+   "url": "https://polyhelper.ai/ms/update.zip"
+  },
+  "nl": {
+   "sha256": "a298565358083d92c332568fa92bb6e745fe8693a8da20f49986d6fd368a2ced",
+   "url": "https://polyhelper.ai/nl/update.zip"
+  },
+  "pl": {
+   "sha256": "a56656f6a44ea80e3448a1f9f9adf2d12e74d0ae6682db453c6c613909f050cd",
+   "url": "https://polyhelper.ai/pl/update.zip"
+  },
+  "pt": {
+   "sha256": "b2503e0c17432b38709d91165a01a798390ba026f22cc1bdd7abf46b97904737",
+   "url": "https://polyhelper.ai/pt/update.zip"
+  },
+  "ro": {
+   "sha256": "93da2873e0d7970fdf97ab51c0c6491f0150a4da656b459e3871af3f80ce9553",
+   "url": "https://polyhelper.ai/ro/update.zip"
+  },
+  "ru": {
+   "sha256": "1151e1124d13dae8339045b5548413872658d83a9c8698390cda44b0121b018d",
+   "url": "https://polyhelper.ai/ru/update.zip"
+  },
+  "sk": {
+   "sha256": "b7704c6069a88cd6edd456ba6a7ee092f16f8dd5e7dd7787d267d64882273167",
+   "url": "https://polyhelper.ai/sk/update.zip"
+  },
+  "sw": {
+   "sha256": "b8d6b830159650d4cc10e90effcfa6b82a41a40e03d1f018519ad7b59e02e3be",
+   "url": "https://polyhelper.ai/sw/update.zip"
+  },
+  "ta": {
+   "sha256": "ea9cfdb12f4f51cb85c93208013b79c6c6efd6c8ca53346b30ca06f6c96cb700",
+   "url": "https://polyhelper.ai/ta/update.zip"
+  },
+  "te": {
+   "sha256": "f4a55e8a5a00b872b9855da9407c993b12ef6ed3c124370a455a36cdcd3630e8",
+   "url": "https://polyhelper.ai/te/update.zip"
+  },
+  "th": {
+   "sha256": "baace917db8de1ac7ac26af4e819c493496b4ff7fb1d4ce30d8591e2176c0fb4",
+   "url": "https://polyhelper.ai/th/update.zip"
+  },
+  "tr": {
+   "sha256": "dca4b759ffb7c5303f22b7cbe9d12c0b33df6f2c91b85811aae3bc0698303d1a",
+   "url": "https://polyhelper.ai/tr/update.zip"
+  },
+  "uk": {
+   "sha256": "35f6716bce50d0196867e882456fb4e93a502025d108f2c9a0de1bc59f798012",
+   "url": "https://polyhelper.ai/uk/update.zip"
+  },
+  "ur": {
+   "sha256": "903bd84ae92d7f48f1279285bcfa3526c1291e3af0cb314fbdd7e7369785d9d0",
+   "url": "https://polyhelper.ai/ur/update.zip"
+  },
+  "uz": {
+   "sha256": "f11ce19132d18196e9e39c4540bc608fe00edec9e2a1cee6713a4a857d191dde",
+   "url": "https://polyhelper.ai/uz/update.zip"
+  },
+  "vi": {
+   "sha256": "46c9dcc67c5b9e716c210845eb6a70f5641aca47f758e1af99cc4bd2ba616d11",
+   "url": "https://polyhelper.ai/vi/update.zip"
+  },
+  "zh": {
+   "sha256": "15154db415ecbfebf5e6d7dfe0d69f7adf4972b198bc6d02e17cf72eb76a292a",
+   "url": "https://polyhelper.ai/zh/update.zip"
+  }
+ }
+}
