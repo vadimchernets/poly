@@ -1,0 +1,8 @@
+/* The Poly wordmark (owner 27.11.2026, the registered logo ~/Desktop/Poly Logo.png): POLY HELPER in capitals, the bold
+   geometric face (Montserrat), a blue-to-violet gradient; the moving atom stays on its left. The header names the section
+   (POLY DUO, POLY RESEARCH, POLY COLLAB, POLY MONEY, POLY TOP, POLY TRENDS), the footer always says POLY HELPER.
+   Written into every page by scripts/site-header-home.py. */
+@font-face{font-family:"Poly Wordmark";font-style:normal;font-weight:700 800;font-display:swap;src:url(/poly/fonts/montserrat-latin.woff2) format("woff2")}
+.wordmark{font-family:"Poly Wordmark",Montserrat,"Segoe UI",system-ui,sans-serif;font-weight:700;font-style:normal;letter-spacing:.03em;text-transform:uppercase;white-space:nowrap;
+  background:linear-gradient(90deg,#5e80e6 0%,#5e80e6 34%,#7a4fa8 72%,#7a4fa8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.wordmark.wm-white{background:none;color:#fff;-webkit-text-fill-color:#fff}

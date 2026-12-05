@@ -1,0 +1,156 @@
+/* /app, /privacy (Privacy & Terms), /support, /terms — decision of 30.09 (APP-И-УСЛОВИЯ-30-сен/РЕШЕНИЕ.md).
+   Kept apart from site.css on purpose: site.css is edited by the About/footer work at the same time. */
+
+/* ---------- /app: first screen ---------- */
+.ah {
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  grid-template-areas: "copy shot" "meta shot"; align-items: end; column-gap: 56px; row-gap: 26px;
+  max-width: 1180px; margin-inline: auto; padding: 90px 0 40px; text-align: left;
+}
+.ah-copy { grid-area: copy; display: flex; flex-direction: column; gap: 22px; }
+.ah-copy > *, .ah-meta > * { margin-inline: 0; }
+.ah-shot { grid-area: shot; align-self: center; }
+.ah-meta { min-width: 0; grid-area: meta; align-self: start; display: flex; flex-direction: column; gap: 14px; }
+.ah h1 {
+  max-width: 16ch; font-size: clamp(2.3rem, 4.6vw, 4.1rem); font-weight: 900; line-height: 1.06; letter-spacing: -.03em;
+  background-image: linear-gradient(135deg, var(--blue), var(--purple) 25%, var(--pink) 50%, var(--blue) 75%, var(--purple));
+  background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: shimmer 6s ease infinite;
+}
+.ah .hero-what { max-width: 40ch; margin-top: 0; font-weight: 600; color: #e4e4ee; }
+.trust { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.trust li {
+  padding: 8px 14px; border-radius: 50px; font-weight: 700; font-size: .98rem; line-height: 1.3; white-space: nowrap;
+  border: 1px solid rgb(78 205 196 / .45); background: rgb(78 205 196 / .1);
+}
+.trust li:first-child { border-color: rgb(240 147 251 / .55); background: rgb(240 147 251 / .12); }
+.price-local { color: var(--muted); font-size: .95rem; line-height: 1.5; }
+.soon { color: #c8c8d2; font-weight: 600; line-height: 1.5; }
+.soon::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 10px; border-radius: 50%; background: var(--teal); vertical-align: .12em; }
+
+/* ---------- /app: three blocks with store screens ---------- */
+.ab h2 { font-size: clamp(1.9rem, 3.6vw, 3.1rem); }
+.ab .sub { max-width: 44ch; }
+.example {
+  display: grid; gap: 10px; max-width: 460px; margin-top: 4px; padding: 20px 22px; border-radius: 18px; text-align: left;
+  border: 1px solid rgb(102 126 234 / .4); background: var(--surf, rgb(38 22 72 / .6));
+}
+.example p { line-height: 1.5; color: var(--text); }
+.example small { display: block; margin-bottom: 2px; color: var(--muted); font-size: .85rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+.example .ex-h { color: var(--pink); font-size: .9rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.example .ex-you { padding: 10px 14px; border-radius: 14px 14px 14px 4px; background: rgb(255 255 255 / .06); }
+.example .ex-agent { padding: 10px 14px; border-radius: 14px 14px 4px 14px; background: rgb(102 126 234 / .16); }
+.ex-yes { display: inline-block; margin-left: 6px; padding: 2px 14px; border-radius: 50px; background: var(--grad); color: #fff; font-weight: 700; }
+.example .ex-done { padding: 10px 14px; border-radius: 14px; border: 1px solid rgb(78 205 196 / .45); background: rgb(78 205 196 / .1); }
+.extras { display: grid; gap: 12px; max-width: 480px; list-style: none; margin: 0; padding: 0; text-align: left; }
+.extras li { display: flex; gap: 12px; align-items: baseline; color: #d6d6e0; line-height: 1.5; }
+.extras .tag { flex: none; padding: 3px 12px; border-radius: 50px; font-size: .85rem; border: 1px solid rgb(240 147 251 / .5); background: rgb(240 147 251 / .12); color: var(--text); }
+
+/* ---------- /app: quotes ---------- */
+.quotes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; max-width: 980px; margin-inline: auto; text-align: left; }
+.quote { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: 26px 26px 22px; border-radius: 20px; border: 1px solid var(--line); background: var(--surf, rgb(38 22 72 / .6)); }
+.quote blockquote p { font-size: 1.12rem; line-height: 1.6; color: var(--text); }
+.quote figcaption { display: flex; align-items: center; gap: 12px; }
+.quote figcaption img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; }
+.quote figcaption b { display: block; }
+.quote figcaption small { color: var(--muted); }
+.quote figcaption .tr-orig { display: block; margin-top: 0; padding: 4px 0; min-height: 0; }
+.q-links { margin-top: 26px; color: var(--muted); }
+.q-links a { display: inline-block; padding-block: 12px; color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+.ad .roles-note a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+.ac .maker { color: var(--muted); font-size: .95rem; }
+
+@media (max-width: 992px) {
+  .ah { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "meta" "shot"; max-width: 640px; padding-top: 56px; }
+  .ah-shot { justify-self: center; }
+}
+@media (max-width: 768px) {
+  .quotes { grid-template-columns: minmax(0, 1fr); }
+  .l-split.ab .example, .l-split.ab .extras { margin-inline: auto; }
+}
+@media (max-width: 576px) {
+  .ah { padding-top: 36px; row-gap: 22px; }
+  .ah-copy { gap: 16px; }
+  .ah h1 { font-size: 2.2rem; }
+  .trust { gap: 6px; }
+  .trust li { padding: 6px 11px; font-size: .9rem; white-space: normal; }
+  .example { padding: 16px; }
+  .quote { padding: 22px 18px 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .ah h1 { animation: none; } }
+
+/* ---------- Privacy & Terms, Support, /terms pointer ---------- */
+.prose h2.part { margin-top: 64px; padding-top: 30px; border-top: 1px solid var(--line); font-size: 1.9em; }
+.prose h2.part.first { margin-top: 10px; padding-top: 0; border-top: 0; }
+.page .prose .tldr h3 { margin: 0 0 10px; font-size: 1.15em; color: var(--text); }
+.prose .helpnav + h2.part.first { margin-top: 0; }
+.prose.moved { min-height: 40vh; }
+.prose.moved .btn { margin-top: 10px; }
+
+/* "Download free" label above the store buttons, and the middle button row */
+.dl-free { margin: 0 0 -18px; font-weight: 700; font-size: 1.05rem; letter-spacing: .02em; }
+.ah-meta .dl-free { margin: 16px 0 -22px; }
+.cta-mid { text-align: center; padding-block: 8px 24px; }
+.cta-mid .stores { justify-content: center; }
+
+/* ---------- /app: free map ---------- */
+.free-map { scroll-margin-top: 80px; }
+.fm-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; max-width: 1040px; margin-inline: auto; text-align: left; }
+.fm-col { padding: 22px 22px 18px; border-radius: 20px; border: 1px solid var(--line); background: var(--surf, rgb(38 22 72 / .6)); min-width: 0; }
+.fm-col h3 { margin: 0 0 12px; font-size: 1.15rem; color: var(--pink); }
+.fm-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.fm-col li { line-height: 1.5; color: #d6d6e0; overflow-wrap: anywhere; }
+.fm-col a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+.fm-price { margin: 26px auto 0; max-width: 720px; color: var(--text); font-size: 1.05rem; }
+.fm-cta { margin-top: 18px; }
+@media (max-width: 992px) { .fm-cols { grid-template-columns: minmax(0, 1fr); max-width: 640px; } }
+
+/* З-109: the one-minute "free key" video next to the Duo text */
+.key-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:16px;background:#14121a}
+.key-video .pa-small{margin-top:.6rem}
+
+/* 19.10: first screen = result + three things + the button without scrolling */
+.ah { padding-top: 40px; row-gap: 14px; }
+.ah-copy { gap: 12px; }
+.ah h1 { font-size: clamp(2.1rem, 3.6vw, 3.2rem); max-width: 20ch; }
+.ah .pa-do, .ah .pa-do-h { margin-inline: 0; max-width: 620px; }
+.ah .pa-do { grid-template-columns: 1fr; }
+.ah .pa-more-d { margin: 0; max-width: 620px; }
+.ah .pa-do li { padding: 6px 12px 6px 36px; }
+.ah-meta { gap: 10px; }
+.ah-meta .dl-free { margin: 8px 0 -14px; }
+
+/* 19.10.2026: the cookie banner is now a thin strip; on a phone the Google Play button must clear it on the first screen
+   in every language (the long ones wrap the title to 4 lines), so the top of /app/ is tighter. Nothing is removed. */
+@media (max-width: 576px) {
+  .ah { padding-top: 20px; row-gap: 12px; }
+  .ah h1 { font-size: 1.85rem; }
+  .ah-copy { gap: 9px; }
+  .ah .pa-do li { padding-block: 4px; }
+  .ah-meta { gap: 8px; }
+  .ah-meta .dl-free { margin: 4px 0 -14px; }
+}
+@media (min-width: 993px) { .ah { padding-top: 24px; } }
+
+/* /app/beta/: three plain steps to the TestFlight install (26.10.2026) */
+.beta { max-width: 640px; margin: 0 auto; padding: 48px 16px 56px; text-align: center; }
+.beta h1 { margin-bottom: 12px; }
+.beta-line { margin: 0 auto 24px; opacity: .85; }
+.beta-steps { list-style: none; counter-reset: bs; margin: 0 0 28px; padding: 0; text-align: left; }
+.beta-steps li { counter-increment: bs; position: relative; padding: 14px 16px 14px 60px; margin-bottom: 10px; border: 1px solid rgb(127 127 127 / .3); border-radius: 14px; font-size: 1.05rem; line-height: 1.45; }
+.beta-steps li::before { content: counter(bs); position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border-radius: 50%; background: var(--grad); color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.beta-soon { margin-top: 22px; font-size: .9rem; opacity: .6; }
+
+/* /app/beta/ for everyone: large type, one card per step, big green button; the badge choice panel (26.10.2026) */
+.beta { max-width: 680px; font-size: 1.2rem; }
+.beta h1 { font-size: clamp(1.8rem, 6vw, 2.5rem); }
+.beta-steps li.beta-step { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; padding: 20px 18px; font-size: 1.3rem; }
+.beta-steps li.beta-step::before { position: static; transform: none; flex: none; width: 42px; height: 42px; font-size: 1.2rem; }
+.beta-ic { font-size: 1.9rem; flex: none; }
+.beta-tx { flex: 1 1 200px; }
+.beta-shot { flex: 0 0 100%; }
+.beta-shot:empty { display: none; }
+.beta-shot img { display: block; max-width: 100%; height: auto; border-radius: 12px; }
+a.btn.beta-go { background: #1f9d4d; color: #fff; min-height: 72px; font-size: 1.4rem; width: 100%; max-width: 420px; justify-content: center; }
+a.btn.beta-go:hover { background: #17843f; box-shadow: 0 15px 30px rgb(31 157 77 / .4); }
+.beta-what { margin-top: 32px; font-size: 1rem; opacity: .85; }

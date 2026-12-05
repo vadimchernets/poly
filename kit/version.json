@@ -1,0 +1,157 @@
+{
+ "app": {
+  "a1": {
+   "android": "1.2.1",
+   "ios": "1.2.1"
+  },
+  "a2": {
+   "android": "1.1.0",
+   "ios": "0.4.0"
+  }
+ },
+ "kit": "1.5.10",
+ "news": {
+  "ar": "على الحاسوب، يبدأ Poly الآن بأربعة طرق واضحة: Claude، أو الذكاء الاصطناعي الذي تدفع له بالفعل، أو مجانًا، أو العودة إلى الهاتف، ويكتب تحت كل طريق ماذا سيحدث عند الضغط عليه.",
+  "bn": "কম্পিউটারে Poly এখন চারটি পরিষ্কার পথ দিয়ে শুরু করে: Claude, যে এআই-এর জন্য আপনি আগে থেকেই টাকা দেন, বিনামূল্যে, অথবা ফোনে ফিরে যাওয়া — আর প্রতিটির নিচে লেখে চাপলে কী হবে।",
+  "de": "Auf dem Computer beginnt Poly jetzt mit vier klaren Wegen: Claude, die KI, für die Sie schon zahlen, kostenlos oder zurück zum Handy, und sagt unter jedem, was beim Tippen passiert.",
+  "en": "On the computer, Poly now starts with four clear ways: Claude, the AI you already pay for, free, or back to the phone, and says under each what the press does.",
+  "es": "En la computadora, Poly ahora empieza con cuatro caminos claros: Claude, la IA por la que ya paga, gratis o volver al teléfono, y debajo de cada uno dice qué pasará al tocarlo.",
+  "fil": "Sa computer, nagsisimula na ang Poly sa apat na malinaw na daan: Claude, ang AI na binabayaran mo na, libre, o bumalik sa telepono, at sinasabi sa ilalim ng bawat isa kung ano ang mangyayari kapag pinindot.",
+  "fr": "Sur l’ordinateur, Poly commence maintenant par quatre chemins clairs : Claude, l’IA que vous payez déjà, gratuit, ou retour au téléphone, et indique sous chacun ce qui se passe quand on appuie.",
+  "hi": "कंप्यूटर पर Poly अब चार साफ़ रास्तों से शुरू होता है: Claude, वह AI जिसके लिए आप पहले से पैसे देते हैं, मुफ़्त, या वापस फ़ोन पर — और हर एक के नीचे बताता है कि दबाने पर क्या होगा।",
+  "id": "Di komputer, Poly kini dimulai dengan empat jalan yang jelas: Claude, AI yang sudah Anda bayar, gratis, atau kembali ke ponsel, dan di bawah tiap jalan tertulis apa yang terjadi saat ditekan.",
+  "ja": "パソコンの Poly は、わかりやすい4つの道から始まるようになりました。Claude、すでに支払っている AI、無料、スマートフォンに戻る。それぞれの下に、押すと何が起きるかを書いています。",
+  "ko": "컴퓨터의 Poly가 이제 네 가지 분명한 길로 시작합니다: Claude, 이미 결제 중인 AI, 무료, 또는 휴대폰으로 돌아가기. 각 길 아래에 누르면 어떻게 되는지 적어 둡니다.",
+  "pt": "No computador, o Poly agora começa com quatro caminhos claros: Claude, a IA pela qual você já paga, de graça ou voltar ao celular, e embaixo de cada um diz o que acontece ao tocar.",
+  "ru": "На компьютере Poly теперь начинает с четырёх понятных путей: Claude, ИИ, за который вы уже платите, бесплатно или назад на телефон, — и под каждым пишет, что будет после нажатия.",
+  "sw": "Kwenye kompyuta, Poly sasa inaanza na njia nne zilizo wazi: Claude, AI unayolipia tayari, bure, au kurudi kwenye simu, na chini ya kila moja inasema kitakachotokea ukibonyeza.",
+  "uk": "На комп’ютері Poly тепер починає з чотирьох зрозумілих шляхів: Claude, ШІ, за який ви вже платите, безплатно або назад на телефон, — і під кожним пише, що буде після натискання.",
+  "ur": "کمپیوٹر پر Poly اب چار صاف راستوں سے شروع ہوتا ہے: Claude، وہ اے آئی جس کی ادائیگی آپ پہلے سے کرتے ہیں، مفت، یا واپس فون پر — اور ہر ایک کے نیچے لکھتا ہے کہ دبانے پر کیا ہوگا۔",
+  "zh": "在电脑上，Poly 现在从四条清楚的路开始：Claude、您已经付费的 AI、免费，或者回到手机，并在每一条下面写明点下去会怎样。"
+ },
+ "plus": {
+  "ar": {
+   "sha256": "4782d002b6205c2823fd58c1e0790728c50f74764f6015b7e19b1f309aad63d8"
+  },
+  "bn": {
+   "sha256": "5584eb035c31b6fc26a6795727872312c87136c9734add0cea883418c9e3f9ea"
+  },
+  "de": {
+   "sha256": "2e45ab262a4bed02ea7435d53b286a4c6168889f2c76a99a2949977b00860909"
+  },
+  "en": {
+   "sha256": "9c9c95f5230618287c8953f383f52a1d384f2c985335f18f2c10e18e36f45c22"
+  },
+  "es": {
+   "sha256": "e4207ac9509086e9b09544917f8648ccce9327a3e0298dbab22b18da3aa74ef4"
+  },
+  "fil": {
+   "sha256": "25833ff123d49fdd20b4867f9f664c2e85fb151c70149058106df823e1c8412c"
+  },
+  "fr": {
+   "sha256": "c86a8b5ea8989ce54f6676361b84f627038ae8afaa149cba46fee3daee891e3f"
+  },
+  "hi": {
+   "sha256": "d1952b369b4e4d4280e41d05ed9a9fde7baf31e8f042f3cb9761f6c2fc4743b5"
+  },
+  "id": {
+   "sha256": "18deaf2addeb0094e99f0a156a6d2f1693654c88121ab37ac14365efaccc23f4"
+  },
+  "ja": {
+   "sha256": "7fbf40a01dc642269527a08ac7581906074731f86b06d7e50b27ac0c44b2d8b1"
+  },
+  "ko": {
+   "sha256": "13adece09393f433e96c9cae1aca2bf556e1c5b5e898ac45a8e4c752e429fe0b"
+  },
+  "pt": {
+   "sha256": "f19ee9c7c51cbf1b2520761f70b18d78ebba48d9afd657c34113a0ad13d43040"
+  },
+  "ru": {
+   "sha256": "9000a2f72458a44383064ff0268b92b2ca1c48070087a29b55633f15f191815e"
+  },
+  "sw": {
+   "sha256": "549ca9c173c07d0e869eda057a4bae822c827c08a8def64e366ad51a2da168de"
+  },
+  "uk": {
+   "sha256": "fd6e3ac373a59f576370aa5847963badd68d837095e15aac0a499755a6b079bf"
+  },
+  "ur": {
+   "sha256": "9e27cdfb3452ffe750fce79763b4afaf777be55b8ce6bb29727867a53a56d9b3"
+  },
+  "zh": {
+   "sha256": "2e4f9faed6ee289770a46bce3fb103e7180af189ac284acb5c9f705f6319389a"
+  }
+ },
+ "sig": "f808a990050d5fb7ca09dda860b5b5487b2c69cefa5a3427134370e9e5253652407b64e139a5def1a8b0e269f5cd37686a99ee31d64d2b77441e0254c3287404",
+ "v": 1,
+ "zips": {
+  "ar": {
+   "sha256": "f8061ba6b48d50da558bc7b62d9d1eb6c6383b48f98fd21d900168c8f197e491",
+   "url": "https://polyhelper.ai/ar/update.zip"
+  },
+  "bn": {
+   "sha256": "b41e3233cfc45c02092cbf12d59197efdcebbe4162cebfb309ad3aba541113d8",
+   "url": "https://polyhelper.ai/bn/update.zip"
+  },
+  "de": {
+   "sha256": "796326262a4c512c888c07a9e22e92e9edf93b8518de38b41dce9871835478e5",
+   "url": "https://polyhelper.ai/de/update.zip"
+  },
+  "en": {
+   "sha256": "8530f1aa2fea0f47c29f2df71b99f2c361870899a3545ba270210aa62acaf54c",
+   "url": "https://polyhelper.ai/en/update.zip"
+  },
+  "es": {
+   "sha256": "67ed8d809c53d309834034c51f935c784e2814951f46349d8fa661c1b5c6e0cc",
+   "url": "https://polyhelper.ai/es/update.zip"
+  },
+  "fil": {
+   "sha256": "7a96ce875157031bc797f924feecf6f1312186eba26f4ffb07d64112c199ae77",
+   "url": "https://polyhelper.ai/fil/update.zip"
+  },
+  "fr": {
+   "sha256": "fa9991e8475ff3377c1ace19fd3dc61225a624a469f39baf5946cf2920ea9297",
+   "url": "https://polyhelper.ai/fr/update.zip"
+  },
+  "hi": {
+   "sha256": "a86ea1d4a9e7a74d674f7811ef8df200e0d7dbc7cb00a6c00a6821cd404aca07",
+   "url": "https://polyhelper.ai/hi/update.zip"
+  },
+  "id": {
+   "sha256": "f435cd585bfe707f387d5a77d9626b637c1d900550a27cc4d1e97365c9f605f7",
+   "url": "https://polyhelper.ai/id/update.zip"
+  },
+  "ja": {
+   "sha256": "d84fdd87d1c16fb738dd97a4f0d4a735b9d7d62b3228ad74f46ca6f2ae18c55a",
+   "url": "https://polyhelper.ai/ja/update.zip"
+  },
+  "ko": {
+   "sha256": "35d7463b42201ab1d62710fc0026faeb42198a70077abb52e7bed28741aa9107",
+   "url": "https://polyhelper.ai/ko/update.zip"
+  },
+  "pt": {
+   "sha256": "668b5676516e1892f8941c866765a22444adf3fad7ce156cd6012bef2a2768ec",
+   "url": "https://polyhelper.ai/pt/update.zip"
+  },
+  "ru": {
+   "sha256": "438ec9f7109a1962bb9a6f6e659c6a6c5c92724db02037fd4006713653b7e9d4",
+   "url": "https://polyhelper.ai/ru/update.zip"
+  },
+  "sw": {
+   "sha256": "7c6ea65df0eab98f0a4180ae4ce196beb187003be1edcac5eadb4017175c2f91",
+   "url": "https://polyhelper.ai/sw/update.zip"
+  },
+  "uk": {
+   "sha256": "e4565e4388d172df6663e5e3f52a9903ce130f9048fac7e9ae813a10b9850f53",
+   "url": "https://polyhelper.ai/uk/update.zip"
+  },
+  "ur": {
+   "sha256": "fe840c67acaca0b7fdbe376f29f7b2233ed0438a3e6fb9c0530f1cef40aac806",
+   "url": "https://polyhelper.ai/ur/update.zip"
+  },
+  "zh": {
+   "sha256": "6402f9919e94183824572887e7d56b70dfe76af910c9613a57d7119c224fea56",
+   "url": "https://polyhelper.ai/zh/update.zip"
+  }
+ }
+}
