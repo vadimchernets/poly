@@ -1,0 +1,163 @@
+/* Poly — the install block of polyhelper.ai/<lang>/go (council 24.11.2026, plan 2.1-2.3; site/build-install.py).
+   The phone sends one link: /<lang>/go#k=<pair>&ai=<ai>. The part after # never leaves this browser. This script reads
+   it, picks the computer's system, and makes the installer file right here, with the language, the AI and the pair
+   inside: Windows — "Install Poly.cmd", Linux — install-poly.sh. Each of them runs the one line below (install.sh /
+   install.ps1 from polyhelper.ai). Nothing is sent anywhere.
+   Mac (decision R-020, 29.11.2026): the signed and notarized «Install Poly.app» from /dl/mac/install-poly-<lang>.zip — the
+   app is named in the page's language and reads the language from its name; a link with a pair also shows
+   poly-install://setup?lang=…&ai=…&k=…, which hands the pair and the AI to the app (scripts/mac-installer/). */
+(function () {
+  "use strict";
+  var box = document.getElementById("install");
+  if (!box) { return; }
+  var lang = box.getAttribute("data-lang") || "en";
+  var AIS = ["claude", "codex", "opencode", "gemini", "grok", "kimi", "auto"];
+  // the languages site/dl/mac/ has a zip for (scripts/mac-installer/build.sh, config/languages.json; site/check-site.sh compares)
+  var MAC_ZIPS = ["en", "zh", "hi", "es", "ar", "fr", "bn", "pt", "ru", "id", "ur", "de", "ja", "ko", "uk"];
+
+  function fromHash() {
+    var out = { k: "", ai: "auto" };
+    var h = (location.hash || "").replace(/^#/, "").split("&");
+    for (var i = 0; i < h.length; i++) {
+      var kv = h[i].split("=");
+      var key = decodeURIComponent(kv[0] || ""), val = decodeURIComponent(kv.slice(1).join("=") || "");
+      if (key === "k") { out.k = val.replace(/[^0-9A-Za-z-]/g, "").slice(0, 64); }
+      if (key === "ai") { val = val.toLowerCase(); out.ai = AIS.indexOf(val) >= 0 ? val : (val === "agy" ? "gemini" : "auto"); }
+    }
+    return out;
+  }
+
+  function systemOf() {
+    var ua = (navigator.userAgent || "") + " " + (navigator.platform || "");
+    var uad = navigator.userAgentData && navigator.userAgentData.platform ? navigator.userAgentData.platform : "";
+    var cros = /CrOS/.test(ua);   // Chromebook: Linux must be turned on first (data-cros step on #poly-open)
+    var touchMac = /Mac/.exec(ua) && navigator.maxTouchPoints > 1;
+    if (/Android|iPhone|iPad|iPod/i.exec(ua) || touchMac) { return "phone"; }
+    if (cros) { return "cros"; }
+    if (/Win/i.exec(uad + " " + ua)) { return "win"; }
+    if (/Mac/i.exec(uad + " " + ua)) { return "mac"; }
+    return "linux";
+  }
+
+  function isSafari() {
+    var ua = navigator.userAgent || "";
+    return /Safari\//.test(ua) && !/Chrome|Chromium|CriOS|Edg|Firefox|FxiOS|OPR|Brave|YaBrowser/.test(ua);
+  }
+
+  function lineSh(p) {
+    return "curl -fsSL https://vadimchernets.github.io/poly/install.sh | sh -s -- --lang " + lang + " --ai " + p.ai + (p.k ? " --pair " + p.k : "");
+  }
+  function linePs(p) {
+    return "$env:POLY_LANG='" + lang + "'; $env:POLY_AI='" + p.ai + "'; $env:POLY_PAIR='" + p.k + "'; irm https://vadimchernets.github.io/poly/install.ps1 | iex";
+  }
+
+  function macPairLink(p) {
+    return "poly-install://setup?lang=" + lang + "&ai=" + encodeURIComponent(p.ai) + "&k=" + encodeURIComponent(p.k);
+  }
+
+  function installer(os, p) {
+    if (os === "win") {
+      // council INSTALL-NEWCOMER-2911 (five families + the follow-up of three): no -ExecutionPolicy Bypass - the policy guards .ps1
+      // files, not the text iex runs, and Bypass is what antivirus heuristics read as a trojan's handwriting
+      var cmd = "@echo off\r\npowershell -NoProfile -Command \"" + linePs(p) + "\"\r\npause\r\n";
+      return { name: "Install Poly.cmd", blob: new Blob([cmd], { type: "application/octet-stream" }) };
+    }
+    var sh = "#!/bin/sh\n" + lineSh(p) + "\n";
+    return { name: "install-poly.sh", blob: new Blob([sh], { type: "application/x-sh" }) };
+  }
+
+  var dl = document.getElementById("poly-dl");
+  var hint = document.getElementById("poly-hint");
+  var phone = document.getElementById("poly-phone");
+  var lineEl = document.getElementById("poly-line");
+  var aiSh = document.getElementById("poly-ai-sh");
+  var aiPs = document.getElementById("poly-ai-ps");
+  var url = null;
+  var downloaded = false;   // «Download» was pressed: the «Link with your phone» step appears
+
+  function show(os) {
+    var p = fromHash();
+    var shown = os === "phone" ? "mac" : (os === "cros" ? "linux" : os);
+    if (phone) { phone.hidden = os !== "phone"; }
+    if (lineEl) { lineEl.textContent = shown === "win" ? linePs(p) : lineSh(p); }
+    if (p.k && aiSh) { aiSh.textContent = lineSh(p); }
+    if (p.k && aiPs) { aiPs.textContent = linePs(p); }
+    // council MAC-TRANSITION 01.12.2026 (check round, Opus 4): Safari's steps only in Safari; Chrome, Firefox, Edge — the other text
+    var hk = shown === "mac" && os !== "phone" && !isSafari() ? "data-mac-other" : "data-" + shown;
+    if (hint) { hint.textContent = hint.getAttribute(hk) || hint.getAttribute("data-" + shown) || hint.textContent; }
+    var how = document.getElementById("poly-open");   // council INSTALL-NEWCOMER-2911: how to open PowerShell / Terminal, for this system only
+    if (how) { how.textContent = os === "phone" ? "" : (how.getAttribute(os === "cros" ? "data-cros" : "data-" + shown) || ""); how.hidden = !how.textContent; }
+    var lead = document.getElementById("poly-lead");   // council 27.11.2026 (MOVE-TO-LAPTOP-2611, second): the promise to link the phone only when the link carries a key
+    if (lead && p.k && lead.getAttribute("data-key")) { lead.textContent = lead.getAttribute("data-key"); }
+    // council 26.11 (MOVE-TO-LAPTOP-2611): the button names this computer's system; the picture of its one window
+    if (dl && dl.getAttribute("data-" + shown)) { dl.textContent = dl.getAttribute("data-" + shown); }
+    var figs = document.querySelectorAll(".os-fig");
+    for (var f = 0; f < figs.length; f++) { figs[f].hidden = figs[f].getAttribute("data-for") !== shown; }
+    var macPair = document.getElementById("poly-mac-pair");
+    if (macPair) {
+      macPair.hidden = !(shown === "mac" && os !== "phone" && p.k && downloaded);   // the last step: after «Download»
+      var a = macPair.querySelector("a");
+      if (a) { a.setAttribute("href", p.k ? macPairLink(p) : "#install"); }
+    }
+    if (dl && shown === "mac") {
+      if (url) { URL.revokeObjectURL(url); url = null; }
+      // council MAC-TRANSITION 01.12.2026 (follow-up): a site language without its own Mac zip gets the English one, never a 404
+      var zl = MAC_ZIPS.indexOf(lang) >= 0 ? lang : "en";
+      dl.href = "/dl/mac/install-poly-" + zl + ".zip";
+      dl.setAttribute("download", "install-poly-" + zl + ".zip");
+    } else if (dl && shown === "win") {
+      // Z-1717: the signed Install Poly.exe (Azure Artifact Signing); the exe reads its language from its name
+      if (url) { URL.revokeObjectURL(url); url = null; }
+      dl.href = "/dl/win/install-poly-" + lang + ".exe";
+      dl.setAttribute("download", "install-poly-" + lang + ".exe");
+    } else if (dl && window.Blob && window.URL && window.TextEncoder) {
+      var f = installer(shown, p);
+      if (url) { URL.revokeObjectURL(url); }
+      url = URL.createObjectURL(f.blob);
+      dl.href = url;
+      dl.setAttribute("download", f.name);
+    }
+  }
+
+  // council INSTALL-NEWCOMER-2911: the row of eleven languages above the button keeps the phone's link (#k=…&ai=…)
+  // (set on load and on every hash change, so a new tab or a copied link carries it too)
+  function keepHash() {
+    var langs = document.querySelectorAll(".go-langs a[hreflang]");
+    for (var j = 0; j < langs.length; j++) { langs[j].setAttribute("href", langs[j].getAttribute("href").split("#")[0] + (location.hash || "")); }
+  }
+  keepHash();
+  window.addEventListener("hashchange", keepHash);
+  var picks = box.querySelectorAll("a[data-os]");
+  for (var i = 0; i < picks.length; i++) {
+    picks[i].addEventListener("click", function (ev) { ev.preventDefault(); show(this.getAttribute("data-os")); });
+  }
+  // З-3606: the choice at the top (phone / Windows / Mac / Claude Code or Codex): the system is set, the page scrolls to the one button;
+  // «already have Claude Code or Codex» opens «Other ways» at the step for a working Claude app
+  var gos = document.querySelectorAll("#go-pick a[data-go]");
+  var calm = window.matchMedia && matchMedia("(prefers-reduced-motion:reduce)").matches;
+  for (var g = 0; g < gos.length; g++) {
+    gos[g].addEventListener("click", function (ev) {
+      ev.preventDefault();
+      var go = this.getAttribute("data-go"), to = dl;
+      if (go === "code") {
+        var more = document.getElementById("go-more");
+        if (more) { more.open = true; }
+        to = document.getElementById("app") || more;
+      } else { show(go === "phone" ? systemOf() : go); }
+      if (to) {
+        to.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: go === "code" ? "start" : "center" });
+        if (go !== "code" && dl && dl.focus) { dl.focus({ preventScroll: true }); }
+        if (go === "code" && to.focus) { to.setAttribute("tabindex", "-1"); to.focus({ preventScroll: true }); }
+      }
+    });
+  }
+  window.addEventListener("hashchange", function () { show(systemOf()); });
+  if (dl) {
+    dl.addEventListener("click", function () {   // never re-runs show(): the Windows/Linux file's blob URL stays alive for the download
+      downloaded = true;
+      var m = document.getElementById("poly-mac-pair");
+      if (m && systemOf() === "mac" && fromHash().k && dl.getAttribute("href").indexOf("/dl/mac/") === 0) { m.hidden = false; }
+    });
+  }
+  show(systemOf());
+})();

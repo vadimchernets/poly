@@ -1,0 +1,157 @@
+{
+ "app": {
+  "a1": {
+   "android": "1.2.1",
+   "ios": "1.2.1"
+  },
+  "a2": {
+   "android": "1.1.0",
+   "ios": "0.4.0"
+  }
+ },
+ "kit": "1.5.12",
+ "news": {
+  "ar": "عادت الشاشة الأولى من حزمة Poly للحاسوب إلى أربع طرق واضحة: إعداد Claude، أو اختيار الذكاء الاصطناعي الذي تدفعون ثمنه بالفعل، أو إعداد مساعدة مجانية بالذكاء الاصطناعي، أو المتابعة مجانًا في تطبيق Poly على هاتفكم.",
+  "bn": "Poly কম্পিউটার কিটের প্রথম স্ক্রিন আবার চারটি স্পষ্ট পথে ফিরে এসেছে: Claude সেট করুন, যে AI-এর জন্য আপনি আগে থেকেই টাকা দেন সেটি বেছে নিন, বিনামূল্যের AI সহায়তা সেট করুন, অথবা আপনার ফোনের Poly অ্যাপে বিনামূল্যে চালিয়ে যান।",
+  "de": "Der erste Bildschirm des Poly-Computer-Kits hat wieder vier klare Wege: Claude einrichten, die KI wählen, für die Sie schon bezahlen, kostenlose KI-Hilfe einrichten oder kostenlos in der Poly-App auf Ihrem Handy weitermachen.",
+  "en": "The first screen of the Poly computer kit is back to four clear ways: set up Claude, choose the AI you already pay for, set up free AI help, or continue for free in the Poly app on your phone.",
+  "es": "La primera pantalla del kit de Poly para la computadora vuelve a tener cuatro caminos claros: configurar Claude, elegir la IA que ya pagas, configurar ayuda de IA gratuita, o continuar gratis en la app de Poly en tu teléfono.",
+  "fil": "Bumalik na sa apat na malinaw na paraan ang unang screen ng Poly computer kit: i-set up ang Claude, piliin ang AI na binabayaran mo na, i-set up ang libreng tulong ng AI, o magpatuloy nang libre sa Poly app sa iyong telepono.",
+  "fr": "Le premier écran du kit Poly pour l’ordinateur revient à quatre voies claires : configurer Claude, choisir l’IA que vous payez déjà, configurer une aide IA gratuite, ou continuer gratuitement dans l’application Poly sur votre téléphone.",
+  "hi": "Poly कंप्यूटर किट की पहली स्क्रीन फिर से चार साफ़ रास्तों पर लौट आई है: Claude सेट करें, जिस AI के लिए आप पहले से पैसे देते हैं उसे चुनें, मुफ़्त AI मदद सेट करें, या अपने फ़ोन के Poly ऐप में मुफ़्त जारी रखें।",
+  "id": "Layar pertama kit komputer Poly kembali menampilkan empat jalur yang jelas: siapkan Claude, pilih AI yang sudah Anda bayar, siapkan bantuan AI gratis, atau lanjutkan gratis di aplikasi Poly di ponsel Anda.",
+  "ja": "Poly のパソコン用キットの最初の画面が、わかりやすい 4 つの道に戻りました。Claude を設定する、すでに料金を払っている AI を選ぶ、無料の AI サポートを設定する、またはスマホの Poly アプリで無料のまま続ける、の 4 つです。",
+  "ko": "Poly 컴퓨터 키트의 첫 화면이 다시 분명한 네 가지 길로 돌아왔습니다. Claude를 설정하거나, 이미 비용을 내고 있는 AI를 고르거나, 무료 AI 도움을 설정하거나, 휴대폰의 Poly 앱에서 무료로 계속할 수 있습니다.",
+  "pt": "A primeira tela do kit do Poly para o computador voltou a ter quatro caminhos claros: configurar o Claude, escolher a IA que você já paga, configurar uma ajuda de IA gratuita, ou continuar de graça no app do Poly no seu celular.",
+  "ru": "Первый экран компьютерного набора Poly снова состоит из четырёх понятных путей: настроить Claude, выбрать ИИ, за который вы уже платите, настроить бесплатную помощь ИИ или продолжить бесплатно в приложении Poly на телефоне.",
+  "sw": "Skrini ya kwanza ya kifurushi cha kompyuta cha Poly imerudi kwenye njia nne zilizo wazi: kusanidi Claude, kuchagua AI ambayo tayari unailipia, kusanidi msaada wa AI wa bure, au kuendelea bure katika programu ya Poly kwenye simu yako.",
+  "uk": "Перший екран комп’ютерного набору Poly знову складається з чотирьох зрозумілих шляхів: налаштувати Claude, обрати ШІ, за який ви вже платите, налаштувати безкоштовну допомогу ШІ або продовжити безкоштовно в застосунку Poly на телефоні.",
+  "ur": "Poly کمپیوٹر کٹ کی پہلی اسکرین دوبارہ چار واضح راستوں پر آ گئی ہے: Claude سیٹ اپ کریں، وہ AI چنیں جس کی آپ پہلے ہی ادائیگی کرتے ہیں، مفت AI مدد سیٹ اپ کریں، یا اپنے فون کی Poly ایپ میں مفت جاری رکھیں۔",
+  "zh": "Poly 电脑套件的第一个屏幕又回到了四条清晰的路：设置 Claude、选择您已经在付费的 AI、设置免费的 AI 帮助，或者在手机上的 Poly 应用里免费继续。"
+ },
+ "plus": {
+  "ar": {
+   "sha256": "996ceb155f5910912f1f01a176398edd32c8407fa5c86556704189a95a916f38"
+  },
+  "bn": {
+   "sha256": "02ae50319230401a71954bea503a6b642ffb257f5882ec98edf0b7090066f79d"
+  },
+  "de": {
+   "sha256": "596a8efb201640c5a133401d03b08721c3fa6705846fefa481065e5644927152"
+  },
+  "en": {
+   "sha256": "c77fd9a48cf1d1649b3502ce4236b2eff487dad85986db32c5d3fb7236102087"
+  },
+  "es": {
+   "sha256": "a08b5c3fb013bb7c207f93a1a753a99041bc7ceed31b7d5693c23398ed98deee"
+  },
+  "fil": {
+   "sha256": "bf6573b0697a854effa34933ea5b2623a6762569b13dcf903a06728f3af3cc71"
+  },
+  "fr": {
+   "sha256": "421bc4bf4bb9e0e8bfb94c0ec8db2e5f46ed3ceb2980db45f40a07ed0de2d579"
+  },
+  "hi": {
+   "sha256": "1059f99c28aa4fcba2f5aa986fb59ba05bf15ae4eac761ccd3bd98f0a6afdabd"
+  },
+  "id": {
+   "sha256": "f1e02797a941baf26861986e9fe6523c6e5abcb4c2f0ffa2c3b5ee57b57343e7"
+  },
+  "ja": {
+   "sha256": "648ca355b2e89bfe84b078e053bbba2c040720fd00af4fe230645fdb6e755adb"
+  },
+  "ko": {
+   "sha256": "8c72fd5f81c3d2767cc67e752036f55ad8d226c5c89c531d2ac49031fab9af8e"
+  },
+  "pt": {
+   "sha256": "72a05f4a69641ccc00d030ab4149db496e4c389e449b41264a9ca668dc459619"
+  },
+  "ru": {
+   "sha256": "986d064c00cb467ce552d89acd2fe965ce76be6412b4c6c83f15b3ba27692e5f"
+  },
+  "sw": {
+   "sha256": "b397e4ba9c0b190fe5ac63329e9c78f7a668b9ab2a3c5868d714fedb4b6caa0e"
+  },
+  "uk": {
+   "sha256": "8930743599f731f6477cbc105d8af8a67bbb6b29af719019719d4f681d1cdbb0"
+  },
+  "ur": {
+   "sha256": "904a50eaab07d73379fbcdd33f2d5fee83dc78f6a018a670b3486dec82ba466b"
+  },
+  "zh": {
+   "sha256": "e44eefa6b5947887d31e347572696c16b73a26db456c99e50dd8d8995e3f14b0"
+  }
+ },
+ "sig": "901fc952bbf4048407b5e4ac209ac4c08624160c4a56fd95eee5c4011f760ca44684d022e7809a4696de1dd95a1553205dac19500349e60c1718df9becee9703",
+ "v": 1,
+ "zips": {
+  "ar": {
+   "sha256": "39890d9a94370f9401da6f2c9ca953a6992b39a1ee778f12663a7e627ee21b2c",
+   "url": "https://polyhelper.ai/ar/update.zip"
+  },
+  "bn": {
+   "sha256": "0e5aa4cb8bf0d3e2cecf10c2780a2ce70c068fbc5bdc47b8dc74086a7e0f719f",
+   "url": "https://polyhelper.ai/bn/update.zip"
+  },
+  "de": {
+   "sha256": "1467b09e50a538ced162f374fa5ee32aa128709472c7296483b8f9dc0ebcaa94",
+   "url": "https://polyhelper.ai/de/update.zip"
+  },
+  "en": {
+   "sha256": "1ef748ea2ddd1c13c0dba295be74e0c7e9bc70c8fe4bd5906ba7fa144d9ab980",
+   "url": "https://polyhelper.ai/en/update.zip"
+  },
+  "es": {
+   "sha256": "dc09767f218ad89a48f2eb0571c79b263a55700d8de540be3e12cb09295d1c51",
+   "url": "https://polyhelper.ai/es/update.zip"
+  },
+  "fil": {
+   "sha256": "2d89aebfcd88a5d8117fbd006065af718ddaa9fdc7b094fbf5110345af737063",
+   "url": "https://polyhelper.ai/fil/update.zip"
+  },
+  "fr": {
+   "sha256": "2d219e0b28d2446ea43e420f3028790ab4e72fd3b6adb96edef81765faef6eb0",
+   "url": "https://polyhelper.ai/fr/update.zip"
+  },
+  "hi": {
+   "sha256": "f385b0be40d174f77dbf7b48f49dcb770d77943de2aadb74fc75e3795ccb4192",
+   "url": "https://polyhelper.ai/hi/update.zip"
+  },
+  "id": {
+   "sha256": "e6cfa7f19f2b89d7e1713ce0549a5d529730158e76323aee408989bd1fb65df6",
+   "url": "https://polyhelper.ai/id/update.zip"
+  },
+  "ja": {
+   "sha256": "478a6664010b087a292b2d440ad2d8dcbd4f0a37bd134bfc5e657012ee3521f6",
+   "url": "https://polyhelper.ai/ja/update.zip"
+  },
+  "ko": {
+   "sha256": "db9122ea208bbc7a678436b02f16403c15cec530f1cacdf2d933687c201a4aa3",
+   "url": "https://polyhelper.ai/ko/update.zip"
+  },
+  "pt": {
+   "sha256": "57f2c7abdf0282cbb72022f6e5cc632780638064401ebb4ee29f515754009b05",
+   "url": "https://polyhelper.ai/pt/update.zip"
+  },
+  "ru": {
+   "sha256": "025254bce605963012f06351baa0cf1f2e1e004f633dbf3bd9ea258151817110",
+   "url": "https://polyhelper.ai/ru/update.zip"
+  },
+  "sw": {
+   "sha256": "96c662cb90f4ee846d6e466ee9ab0517da9b0f1dda0baf8c5d3f561f77e8bd08",
+   "url": "https://polyhelper.ai/sw/update.zip"
+  },
+  "uk": {
+   "sha256": "3351e0a9a15cd69c5754054a020b11d37cdd4e0e0d5a1fa175fa4b1f7a369890",
+   "url": "https://polyhelper.ai/uk/update.zip"
+  },
+  "ur": {
+   "sha256": "f1b25723a9318fb1e28d0a00b3bfca4072ca4821e61b231278170d932539ca49",
+   "url": "https://polyhelper.ai/ur/update.zip"
+  },
+  "zh": {
+   "sha256": "1d10d3a1321652bb9f70e8bb436cda0f7fe7d5b1a166c6621bae8c8a43c4981c",
+   "url": "https://polyhelper.ai/zh/update.zip"
+  }
+ }
+}
