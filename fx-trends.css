@@ -1,0 +1,57 @@
+/* Z-2836 (owner 08.12.2026, council folder TRENDS-ANIMATIONS-0812): the finds of the old Trends and Top, moved to the site.
+   Everything is added by fx-trends.js on top of the existing markup; with reduced motion nothing moves and nothing hides. */
+
+/* 5 · live dot with a ring: "Lesson of the day" and the date of the tip */
+@keyframes fx-ring{0%{box-shadow:0 0 0 0 rgba(75,231,223,.6),0 0 10px #4be7df}70%{box-shadow:0 0 0 9px rgba(75,231,223,0),0 0 10px #4be7df}100%{box-shadow:0 0 0 0 rgba(75,231,223,0),0 0 10px #4be7df}}
+.ld-kick::before{animation:fx-ring 2.2s ease-out infinite}
+.tp-date::before{content:"";display:inline-block;width:8px;height:8px;margin-inline-end:7px;border-radius:50%;background:#4be7df;vertical-align:middle;animation:fx-ring 2.2s ease-out infinite}
+.tp-date:empty::before{display:none}
+
+/* 11 · countdown to the next lesson (local midnight) */
+.fx-count{margin-inline-start:6px;padding-inline-start:10px;border-inline-start:1px solid currentColor;font-variant-numeric:tabular-nums;letter-spacing:.06em;opacity:.85}
+
+/* 3 · running dashed line under the "Idea of the day" card (owner 08.12.2026 18:19) and between the steps of /go/ */
+@keyframes fx-dash-x{to{background-position:32px 0}} /* = the tile width: the loop is seamless */
+@keyframes fx-dash-y{to{background-position:0 24px}}
+.tp-card{position:relative}
+.tp-card::after{content:"";position:absolute;inset-inline:0;bottom:0;height:2px;border-radius:2px;pointer-events:none;
+  background:repeating-linear-gradient(90deg,#9d84f6 0 8px,transparent 8px 16px,#4be7df 16px 24px,transparent 24px 32px) 0 0/32px 2px;animation:fx-dash-x 1.4s linear infinite}
+ol.steps>li{position:relative}
+ol.steps>li:not(:last-child)::after{content:"";position:absolute;inset-inline-start:15px;top:100%;height:18px;width:2px;pointer-events:none;
+  background:repeating-linear-gradient(180deg,#9d84f6 0 6px,transparent 6px 12px) 0 0/2px 12px;animation:fx-dash-y .9s linear infinite}
+
+/* /go/ steps: tap the round mark to fold a finished step */
+.fx-tick{position:absolute;inset-inline-end:0;top:0;width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer;color:inherit;display:grid;place-items:center}
+.fx-tick::before{content:"";width:22px;height:22px;border-radius:50%;border:2px solid rgba(157,132,246,.8);box-sizing:border-box;transition:background .2s,border-color .2s}
+.fx-tick[aria-checked=true]::before{background:#4ade80 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23052e16' d='M9.55 17.3 4.8 12.55l1.4-1.4 3.35 3.35 8.25-8.25 1.4 1.4z'/%3E%3C/svg%3E") center/16px no-repeat;border-color:#4ade80}
+.fx-tick:focus-visible{outline:2px solid #4be7df;outline-offset:-4px;border-radius:50%}
+ol.steps>li.fx-done>*:not(:first-child):not(.fx-tick){display:none}
+ol.steps>li.fx-done>p:first-of-type{opacity:.6;text-decoration:line-through;text-decoration-thickness:1px}
+ol.steps>li.fx-tk{padding-inline-end:48px}
+
+/* 2 · shimmering headline of the block "You see 10%..." */
+@keyframes fx-shim{to{background-position:200% 0}}
+.pab h2{background:linear-gradient(100deg,currentColor 0 35%,#9d84f6 45%,#4be7df 50%,#9d84f6 55%,currentColor 65% 100%) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:inherit;animation:fx-shim 6s linear infinite}
+
+/* 1 · breathing glow behind the first screen */
+@keyframes fx-breath{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:.7;transform:scale(1.06)}}
+#get{position:relative;isolation:isolate}
+#get::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60% 55% at 50% 30%,rgba(157,132,246,.28),transparent 70%);animation:fx-breath 7s ease-in-out infinite}
+
+/* 6 · cascade: cards rise as they scroll in */
+.fx-r{opacity:0;translate:0 22px;transition:opacity .7s ease var(--fx-d,0s),translate .7s ease var(--fx-d,0s)}
+.fx-r.fx-in{opacity:1;translate:none}
+
+/* 7 · the AI sphere (a square, so it can never be squashed) */
+.fx-globe{position:relative;width:min(100%,360px);aspect-ratio:1;margin:28px auto 28px;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(157,132,246,.22),rgba(157,132,246,0) 68%)}
+.fx-globe canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
+
+@media (prefers-reduced-motion:reduce){
+  .ld-kick::before,.tp-date::before,.tp-card::after,ol.steps>li::after,.pab h2,#get::before{animation:none}
+  .pab h2{background:none;-webkit-text-fill-color:currentColor}
+  .fx-r{opacity:1;translate:none;transition:none}
+}
+@media (prefers-color-scheme:light){
+  .fx-tick::before{border-color:rgba(107,79,216,.8)}
+  .fx-globe{background:radial-gradient(circle at 50% 50%,rgba(107,79,216,.14),rgba(107,79,216,0) 68%)}
+}

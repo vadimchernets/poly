@@ -1,0 +1,157 @@
+{
+ "app": {
+  "a1": {
+   "android": "1.2.1",
+   "ios": "1.2.1"
+  },
+  "a2": {
+   "android": "1.1.0",
+   "ios": "0.4.0"
+  }
+ },
+ "kit": "1.5.19",
+ "news": {
+  "ar": "أصبح Poly Helper للكمبيوتر يتحدث 20 لغة: انضمت الفيتنامية والهوسا والأمهرية، وتفتح الشاشة الأولى على الطرق الأربعة.",
+  "bn": "কম্পিউটারের জন্য Poly Helper এখন ২০টি ভাষায়: ভিয়েতনামি, হাউসা ও আমহারিক যোগ হয়েছে, আর প্রথম পর্দায় চারটি পথ দেখা যায়।",
+  "de": "Poly Helper für Ihren Computer spricht jetzt 20 Sprachen: Vietnamesisch, Haussa und Amharisch kommen dazu, und der erste Bildschirm öffnet gleich auf den vier Wegen.",
+  "en": "Poly Helper for your computer now speaks 20 languages: Vietnamese, Hausa and Amharic join, and the first screen opens on the four ways.",
+  "es": "Poly Helper para tu ordenador ya habla 20 idiomas: se suman vietnamita, hausa y amárico, y la primera pantalla abre directo en los cuatro caminos.",
+  "fil": "Ang Poly Helper para sa computer mo ay 20 wika na: nadagdag ang Vietnamese, Hausa at Amharic, at ang unang screen ay bukas agad sa apat na daan.",
+  "fr": "Poly Helper pour votre ordinateur parle désormais 20 langues : le vietnamien, le haoussa et l'amharique s'ajoutent, et le premier écran s'ouvre sur les quatre chemins.",
+  "hi": "कंप्यूटर के लिए Poly Helper अब 20 भाषाओं में है: वियतनामी, हौसा और अम्हारिक जुड़ी हैं, और पहली स्क्रीन पर चारों रास्ते दिखते हैं।",
+  "id": "Poly Helper untuk komputer Anda kini berbahasa 20 bahasa: Vietnam, Hausa, dan Amharik bergabung, dan layar pertama langsung menampilkan empat jalur.",
+  "ja": "パソコン版 Poly Helper が 20 言語になりました。ベトナム語・ハウサ語・アムハラ語が加わり、最初の画面に 4 つの道がそのまま表示されます。",
+  "ko": "컴퓨터용 Poly Helper가 20개 언어를 지원합니다. 베트남어, 하우사어, 암하라어가 추가되었고 첫 화면에서 네 가지 길이 바로 보입니다.",
+  "pt": "O Poly Helper para o seu computador agora fala 20 idiomas: entram vietnamita, hauçá e amárico, e a primeira tela abre direto nos quatro caminhos.",
+  "ru": "Poly Helper для компьютера теперь на 20 языках: добавились вьетнамский, хауса и амхарский, а первый экран открывается сразу на четырёх путях.",
+  "sw": "Poly Helper ya kompyuta yako sasa inazungumza lugha 20: Kivietinamu, Kihausa na Kiamhari zimeongezwa, na skrini ya kwanza inafunguka kwenye njia nne.",
+  "uk": "Poly Helper для комп'ютера тепер 20 мовами: додалися в'єтнамська, хауса й амхарська, а перший екран відкривається одразу на чотирьох шляхах.",
+  "ur": "کمپیوٹر کے لیے Poly Helper اب 20 زبانوں میں ہے: ویتنامی، ہاؤسا اور امہاری شامل ہوئیں، اور پہلی اسکرین پر چاروں راستے نظر آتے ہیں۔",
+  "zh": "电脑版 Poly Helper 现在支持 20 种语言：新增越南语、豪萨语和阿姆哈拉语，第一屏直接显示四条路径。"
+ },
+ "plus": {
+  "ar": {
+   "sha256": "a23ecbfb6a385e4c5726eea5369b1a146962572035637dd3ea637001f3ef4dc5"
+  },
+  "bn": {
+   "sha256": "93522e842a6ae3e88aa9c356caa10cd582e0146d5bf3ec6252a36045666fede9"
+  },
+  "de": {
+   "sha256": "965a052fa771a77e62480e9a4dc7acb4d17957ae99f6ea8e432ebafdd64993ed"
+  },
+  "en": {
+   "sha256": "e7c72fd3cb0c7a5e574b593fed681dbd7b7444c93ff5933d259892acb7fbd337"
+  },
+  "es": {
+   "sha256": "332f7e3083dceff4bff2a58c71f64d870dae738f29dbec5c8f960d3a655f511b"
+  },
+  "fil": {
+   "sha256": "5b36c2a963795f8a0f96b3b8499532aaf7f174d428137adf4087d00595202218"
+  },
+  "fr": {
+   "sha256": "40309e982956c63b2ff18d5b7bfb980c3d70bd54853232b58a03e429fffa0685"
+  },
+  "hi": {
+   "sha256": "097e45e100b3e3e8b8a7602c81929f4edbf8ec8547c3f6ac924cd821733d6757"
+  },
+  "id": {
+   "sha256": "335b055b1fc92884bb8f54b6b203cba05de24c9b3d35789b0fc48571549bcce0"
+  },
+  "ja": {
+   "sha256": "e807bd0245288914cacf9c2d1a0b7e08dfd2069d472e662818b894e50433554a"
+  },
+  "ko": {
+   "sha256": "068ad53dbbf652fda06584d171b08e69c5f23880dc2df8878cd9d1920b6ec271"
+  },
+  "pt": {
+   "sha256": "6cb7a14efcd9827ffcadfabe6b9c2c0b4d6de181134b5c02b44bd8ef4495108e"
+  },
+  "ru": {
+   "sha256": "0f379be686939d8cddd9714a75c827194ad39742c0723eaf49890ec79e7d169f"
+  },
+  "sw": {
+   "sha256": "225f4c0e27268a5affbc9cc763ec5d0d8c7e1d674f7be589a0f4da290ce0ca80"
+  },
+  "uk": {
+   "sha256": "fc9dbf262f894b4419a968e454aca74a9a83e357ddf0e27582c00f576bac10b2"
+  },
+  "ur": {
+   "sha256": "8976adb426af6274f394e7451a378235a0cb7a111a2eea84f93e1d8c7342d379"
+  },
+  "zh": {
+   "sha256": "93e4103d9749b227c4673e16eefb6e16c910000abb0abdbf1dd93f2b4d45b298"
+  }
+ },
+ "sig": "404c5fe340f1e0e7e43ec7dd54c8820bfdc448a36ff1d68c19e88eee6a2adddcf1303a9f46b764afe23d95b2ad89d169558ee177e123076bc575fca6a0d76709",
+ "v": 1,
+ "zips": {
+  "ar": {
+   "sha256": "3be0518c0617cd5766e10ac75d7fd6482ccef4e73bd7c5e79dcb500f4ead8e0f",
+   "url": "https://polyhelper.ai/ar/update.zip"
+  },
+  "bn": {
+   "sha256": "91c1ab810cd53f52e952ef7b88d232df27253ceda8d27a3d826b05649c1024f7",
+   "url": "https://polyhelper.ai/bn/update.zip"
+  },
+  "de": {
+   "sha256": "87599340be6f24255156b2f372368408d01128d6bfdea814b2e9f3ea12b3e884",
+   "url": "https://polyhelper.ai/de/update.zip"
+  },
+  "en": {
+   "sha256": "b9f38d86a3848aa6993bdb5822c627bf2dea0ddf11ea60961911daa2fffff3aa",
+   "url": "https://polyhelper.ai/en/update.zip"
+  },
+  "es": {
+   "sha256": "436e8dcbda9960c731ba254248da1ae1e1e34f2089fe2ead4b91268cfd666dbf",
+   "url": "https://polyhelper.ai/es/update.zip"
+  },
+  "fil": {
+   "sha256": "1fddf43c8ba444ce9c05b00489f0cb9b1b4902414626b4cd76f004989e945410",
+   "url": "https://polyhelper.ai/fil/update.zip"
+  },
+  "fr": {
+   "sha256": "dafac9c1c7c2621611253e21e481df09e1c7701d06e51ba86357e1334196c91f",
+   "url": "https://polyhelper.ai/fr/update.zip"
+  },
+  "hi": {
+   "sha256": "d13c88fc3d27b352e7cce5bd469bead962e6c6b6835df760b744162228272f15",
+   "url": "https://polyhelper.ai/hi/update.zip"
+  },
+  "id": {
+   "sha256": "7627290aa6ddf20a332d7ae34aa052f15d1f3a3d169c9c1d226c8a5ae3ef0c2e",
+   "url": "https://polyhelper.ai/id/update.zip"
+  },
+  "ja": {
+   "sha256": "94dfbceb4b6be528fff98fccbf24ee02ebc9dde5b5b45def3550b89c77b7cbd0",
+   "url": "https://polyhelper.ai/ja/update.zip"
+  },
+  "ko": {
+   "sha256": "897b5a7d0941610a9393eae9a4e1f3fcbfe557b69887688097646eba1da4a225",
+   "url": "https://polyhelper.ai/ko/update.zip"
+  },
+  "pt": {
+   "sha256": "c0fd823747ec047bf4c7a1c48ec79b2db7a53512faa9915258fb306ac3788c31",
+   "url": "https://polyhelper.ai/pt/update.zip"
+  },
+  "ru": {
+   "sha256": "5aa25f33e29f91b61c091751fdbbe46092726cd56e08a3fe9363b94b622315db",
+   "url": "https://polyhelper.ai/ru/update.zip"
+  },
+  "sw": {
+   "sha256": "1aa520d2747f568033f603d55ace79f54e0bba4f8cba7a30a3ac9a9177687726",
+   "url": "https://polyhelper.ai/sw/update.zip"
+  },
+  "uk": {
+   "sha256": "440fcf8ba7765fa6abf6cbdeb3c52c0f141dee80d6dff33d9ed69bc37359c763",
+   "url": "https://polyhelper.ai/uk/update.zip"
+  },
+  "ur": {
+   "sha256": "9a325690942e2a7425ddfb68f50b4200f9153f9986124ad18791c324727f552e",
+   "url": "https://polyhelper.ai/ur/update.zip"
+  },
+  "zh": {
+   "sha256": "f926be6f1774241a21e749b71ae9e89e6f327497a95ae4530bfba00809cde36f",
+   "url": "https://polyhelper.ai/zh/update.zip"
+  }
+ }
+}
