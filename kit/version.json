@@ -1,0 +1,181 @@
+{
+ "app": {
+  "a1": {
+   "android": "1.2.1",
+   "ios": "1.2.1"
+  },
+  "a2": {
+   "android": "1.1.0",
+   "ios": "0.4.0"
+  }
+ },
+ "kit": "1.5.26",
+ "news": {
+  "am": "ከልምምድ ጨዋታው በኋላ አሁን «በተግባር ይሞክሩት» የሚል ቁልፍ አለ። ይጫኑት፤ ለራስዎ ሥራ የተዘጋጀው ጥያቄ ይቀዳል፤ Claude Code ውስጥ ይለጥፉት።",
+  "ar": "بعد لعبة التدريب يظهر الآن زر «جرّبها فعلًا». اضغط عليه ليُنسخ الطلب الجاهز لمهمتك أنت، ثم الصقه في Claude Code.",
+  "bn": "অনুশীলনের গেমের পরে এখন «সত্যি সত্যি চেষ্টা করুন» বোতাম আছে। এটি চাপুন, আপনার নিজের কাজের জন্য তৈরি অনুরোধটি কপি হয়ে যাবে: Claude Code-এ পেস্ট করুন।",
+  "de": "Nach dem Übungsspiel gibt es jetzt die Schaltfläche „Probier es aus“. Ein Klick kopiert die fertige Bitte für Ihre eigene Aufgabe: Fügen Sie sie in Claude Code ein.",
+  "en": "After a practice game there is now a «Try it for real» button. Press it, and the ready request for your own task is copied: paste it into Claude Code.",
+  "es": "Después del juego de práctica ahora hay un botón «Pruébalo de verdad». Púlselo y se copiará la petición lista para su propia tarea: péguela en Claude Code.",
+  "fil": "Pagkatapos ng larong pagsasanay, mayroon na ngayong button na «Subukan ito nang totoo». Pindutin ito at makokopya ang handang kahilingan para sa sarili mong gawain: i-paste ito sa Claude Code.",
+  "fr": "Après le jeu d’entraînement, il y a maintenant un bouton « Essayez pour de vrai ». Appuyez dessus : la demande prête pour votre propre tâche est copiée. Collez-la dans Claude Code.",
+  "ha": "Bayan wasan gwaji yanzu akwai maɓallin «Gwada shi da gaske». Ku danna shi, za a kwafe roƙon da aka shirya don aikinku na kanku: ku liƙa shi a Claude Code.",
+  "hi": "अभ्यास वाले गेम के बाद अब «असल में आज़माएँ» बटन है। इसे दबाएँ, और आपके अपने काम के लिए तैयार अनुरोध कॉपी हो जाएगा: उसे Claude Code में पेस्ट करें।",
+  "id": "Setelah permainan latihan, kini ada tombol «Coba sungguhan». Tekan, dan permintaan siap pakai untuk tugas Anda sendiri akan tersalin: tempelkan di Claude Code.",
+  "ja": "練習ゲームのあとに「本物でやってみる」ボタンが付きました。押すと、ご自分の作業に使えるお願いの文がコピーされます。Claude Code に貼り付けてください。",
+  "ko": "연습 게임이 끝나면 이제 ‘직접 해 보기’ 버튼이 나옵니다. 누르면 내 일에 바로 쓸 수 있는 요청문이 복사됩니다. Claude Code에 붙여 넣으세요.",
+  "pt": "Depois do jogo de treino, agora há um botão «Experimente de verdade». Toque nele e o pedido pronto para a sua própria tarefa será copiado: cole no Claude Code.",
+  "ru": "После игры-тренировки появилась кнопка «Попробовать по-настоящему». Нажмите её, и готовая просьба для вашего дела скопируется: вставьте её в Claude Code.",
+  "sw": "Baada ya mchezo wa mazoezi sasa kuna kitufe cha «Jaribu kwa kweli». Kibonyeze, na ombi lililo tayari kwa kazi yako mwenyewe litanakiliwa: libandike kwenye Claude Code.",
+  "uk": "Після гри-тренування з’явилася кнопка «Спробуй по-справжньому». Натисніть її, і готове прохання для вашої справи скопіюється: вставте його в Claude Code.",
+  "ur": "مشق والے کھیل کے بعد اب «اسے حقیقت میں آزمائیں» کا بٹن ہے۔ اسے دبائیں، آپ کے اپنے کام کی تیار درخواست کاپی ہو جائے گی: اسے Claude Code میں پیسٹ کریں۔",
+  "vi": "Sau trò chơi luyện tập, giờ có nút «Thử thật nào». Bấm vào đó, câu yêu cầu soạn sẵn cho việc của chính bạn sẽ được sao chép: hãy dán vào Claude Code.",
+  "zh": "练习游戏结束后，现在有一个“真实试一试”按钮。点一下，就会复制一条可用于您自己任务的现成请求，粘贴到 Claude Code 即可。"
+ },
+ "plus": {
+  "am": {
+   "sha256": "6ea6cb68aed027102078f0a1f45a52bdbc7adb204bdd07f36b02d4eb19bc8ac4"
+  },
+  "ar": {
+   "sha256": "2cc83346652df7271ad857300eaa770b11c7fa903e5d7b656cb3966d4c02ec68"
+  },
+  "bn": {
+   "sha256": "658c06fca572bb88db1a24e2a679a3b62de543eb936d4673abdb39c3ecd49990"
+  },
+  "de": {
+   "sha256": "91d38dd625626363070a08fb684a1117f1b22a9e5192bb6f07192bcd95c109bd"
+  },
+  "en": {
+   "sha256": "558bcb2a6774d0c69555f9b2ba8f66acaf768521cefcf060c206c6258e9bc961"
+  },
+  "es": {
+   "sha256": "3764ccd493b9d8ed2680bb6ada2307b5748a2abafda0aaf154bae83a00e2a36e"
+  },
+  "fil": {
+   "sha256": "7f592a04f1c4046783ac8806638cd00988f730aa5ff4033a2b77393f08bd854f"
+  },
+  "fr": {
+   "sha256": "782b5d7b57d0966beaa97ce4731e059e9dc0b42b9eb49827abd30dbdaa77d2ed"
+  },
+  "ha": {
+   "sha256": "c79cb43706565d7b8db7dec0d9d558020a30b98b2b28e21c63468c91a56a97b8"
+  },
+  "hi": {
+   "sha256": "e725a15b6aeae4ed42f90d6e8deafbe9384079e41cc18a75546b70033487ac53"
+  },
+  "id": {
+   "sha256": "6aa4e151efefcbb7c352e89bd93827f5ee7b3543d04149eb19e200f819c0e218"
+  },
+  "ja": {
+   "sha256": "7420bfc61b94cb5a9a00c1a370e4dcfc8f0157344f5346816e2cf06e838dd36a"
+  },
+  "ko": {
+   "sha256": "7edfb01deaa1f627a867980f75cf4845a2781eca13fd7b5f81a840607f8e7e57"
+  },
+  "pt": {
+   "sha256": "9868b823967a0551ae227687d7f0cce8ad0a56ff382f8e41100bc7a0af32e7dc"
+  },
+  "ru": {
+   "sha256": "a8e5c73a2e50eb7d6d231a47b1f602b3731de1cbd409cb0074af7ca7682b85c5"
+  },
+  "sw": {
+   "sha256": "11321d199ee5a7720d195c0a7ee6698cab3e2883029e6b66a50c5b4d01c7adc5"
+  },
+  "uk": {
+   "sha256": "b7dfeab2c4862bb2e55bbacacb89a763ea7d3f3a539af31125676ac756ac40a3"
+  },
+  "ur": {
+   "sha256": "8cd4bb02ec7fd638efb420d4812de56750cb69d3e018e173ddb650761e7e4ec5"
+  },
+  "vi": {
+   "sha256": "2ee23797478881db5899509daf78e74c7e8ae7b0bc9989ff38fe3c28f545141a"
+  },
+  "zh": {
+   "sha256": "57af2bfec8d6db28be77fa3cce2f4f032f3ee0d49d38b9196a1b727a77634c45"
+  }
+ },
+ "sig": "096d970edc5f4e0faa68531d5b6f4207331499b9e71c544b340dd7ae898665d5e59253e9fdfced4def5a0855627ad33cdc8a33b17701d7c4f49ac94df09ee10d",
+ "v": 1,
+ "zips": {
+  "am": {
+   "sha256": "12e6615b757412e5f511d29a2d98c173891f0244d0ac36bba8ad1ae15e644464",
+   "url": "https://polyhelper.ai/am/update.zip"
+  },
+  "ar": {
+   "sha256": "ce3df74ca400a007477bd2b18f3a70ec9ec614c6ee06b9dc21e9bf6c1033834b",
+   "url": "https://polyhelper.ai/ar/update.zip"
+  },
+  "bn": {
+   "sha256": "13a6b1dbf2d000e6090ceb756173c6d82677668e54b9455fc93c8c814d7476b1",
+   "url": "https://polyhelper.ai/bn/update.zip"
+  },
+  "de": {
+   "sha256": "efdc26f70645327161a85fbfa12a1266e7ad819b46acf0aaa1f0388b8f7efac7",
+   "url": "https://polyhelper.ai/de/update.zip"
+  },
+  "en": {
+   "sha256": "f9c535522feae913b01248e290ab3e140d10ff54bc091a3bdb58efd6290f38a8",
+   "url": "https://polyhelper.ai/en/update.zip"
+  },
+  "es": {
+   "sha256": "cbcf20c318c186436323eab95ece51d719b73d5b692e4c613367d645a22e8469",
+   "url": "https://polyhelper.ai/es/update.zip"
+  },
+  "fil": {
+   "sha256": "e51d12b700b9712cd8cbc6dd7c945f312eaae253309adf1ae26f7cad0ab207f9",
+   "url": "https://polyhelper.ai/fil/update.zip"
+  },
+  "fr": {
+   "sha256": "388d98768ca3ad60822abc96e14d5df13565d7849b5b0381c5749f53a702c6e4",
+   "url": "https://polyhelper.ai/fr/update.zip"
+  },
+  "ha": {
+   "sha256": "38a3ce93ef1151c40964adfdf342e305072e840abc57cfcd2e20a0ad800a7303",
+   "url": "https://polyhelper.ai/ha/update.zip"
+  },
+  "hi": {
+   "sha256": "5eac459b656284144284a0d5f835f2befe5a61da33decf2d117a40913bbe9470",
+   "url": "https://polyhelper.ai/hi/update.zip"
+  },
+  "id": {
+   "sha256": "db0641126c143436ec05402956a793501e0275d324e0819036d43307e9d5210e",
+   "url": "https://polyhelper.ai/id/update.zip"
+  },
+  "ja": {
+   "sha256": "56990b927d3aab4868ea2833cf400e5d9242cc96b2e1163a38eea51a0dfe74e6",
+   "url": "https://polyhelper.ai/ja/update.zip"
+  },
+  "ko": {
+   "sha256": "283142a76d6d904168614ab300b91855e59ab1f46800e54d2aa1573fab2c5536",
+   "url": "https://polyhelper.ai/ko/update.zip"
+  },
+  "pt": {
+   "sha256": "10e94ac865f45969eeb62161a4e9aa73d7edb6d80a94c379e4b9fac902152183",
+   "url": "https://polyhelper.ai/pt/update.zip"
+  },
+  "ru": {
+   "sha256": "c93a5f9e73d35cabce109a5fc12dc5b3c238d2a062c25931ea6efb9ec086a70c",
+   "url": "https://polyhelper.ai/ru/update.zip"
+  },
+  "sw": {
+   "sha256": "35557a5a1a0dffd51c0484807904993c722eaeec177d13f066455557602e973a",
+   "url": "https://polyhelper.ai/sw/update.zip"
+  },
+  "uk": {
+   "sha256": "07af28131dec99c51b02230aadbcee9d60d3402251586c584d1b6357b2f4596b",
+   "url": "https://polyhelper.ai/uk/update.zip"
+  },
+  "ur": {
+   "sha256": "36f49806fe9bd21c92dd18facd2b8f78b0846c872e5f5ef6a93cb7c1302f7fcc",
+   "url": "https://polyhelper.ai/ur/update.zip"
+  },
+  "vi": {
+   "sha256": "315efc934d8fcf1cfcbec666bc46a53cb0d640b9067bfb2d517c3d392586fac6",
+   "url": "https://polyhelper.ai/vi/update.zip"
+  },
+  "zh": {
+   "sha256": "99273e4ddd940ec04420d3059f20d8818b286ebec3d0cc82b616c966b88dabdc",
+   "url": "https://polyhelper.ai/zh/update.zip"
+  }
+ }
+}
